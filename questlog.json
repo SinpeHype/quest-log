@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 220,
-  "funkspruch": "Deine Idee steht: ein neuer, riesiger Roboter aus deiner eigenen Fabrik. Das Konzept mit Bildern ist da. Sag Ja, dann baue ich die erste Testversion.",
+  "schrott": 240,
+  "funkspruch": "Sieben neue Formen für den großen Roboter sind gezeichnet, dazu sechs besondere Aufgaben. Such dir eine Form aus, dann baue ich los.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -45,9 +45,9 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Neuen Roboter ansehen",
+      "titel": "Form für Roboter wählen",
       "status": "du",
-      "zeit": "2026-12-28T17:01:02Z"
+      "zeit": "2026-12-28T17:48:14Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
