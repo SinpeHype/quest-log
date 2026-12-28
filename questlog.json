@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 500,
-  "funkspruch": "Die Fabrik ist jetzt eine echte Halle: Etagen, Wände, Rampen. Ware fällt in Kapseln zur Erde. Als Nächstes probiert Niklas sie aus.",
+  "schrott": 520,
+  "funkspruch": "Die alte Fabrik ist jetzt früh da: Pult reparieren, Strom an, durchatmen. Alles kostet nur noch Geld. Als Nächstes: ausprobieren!",
   "aufgaben": [
     {
       "titel": "Markierungen wählen",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Fabrik früher, nur mit Geld",
-      "status": "arbeit",
-      "zeit": "2026-12-28T23:15:36Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T23:45:22Z"
     }
   ]
 }
