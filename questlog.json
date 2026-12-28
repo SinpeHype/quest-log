@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 360,
-  "funkspruch": "Wenn Luft oder Treibstoff knapp werden, klingt es jetzt wie eine echte Warnung. Hör dir die neue Hörprobe an und entscheide über den Sauger.",
+  "schrott": 380,
+  "funkspruch": "Jeder Roboter hat jetzt seinen eigenen kleinen Ruf. Waschanlage, Kurier und Schwarm klingen nach Weltraum. Bitte einmal anhören.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -97,7 +97,7 @@
     {
       "titel": "Alle Töne überarbeiten",
       "status": "du",
-      "zeit": "2026-12-28T21:12:04Z"
+      "zeit": "2026-12-28T21:32:12Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
