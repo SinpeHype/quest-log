@@ -1,9 +1,14 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 140,
-  "funkspruch": "Die Station blitzt dir jetzt von weitem zu, oben rechts steht deine Höhe und der Ring läuft flüssiger. Als Nächstes bist du dran: anspielen!",
+  "schrott": 160,
+  "funkspruch": "Alle Fahrzeuge dürfen jetzt in die Waschanlage, und die nervigen Linien sind weg. Für das große Ende gibt es sieben Bilder: Du darfst wählen!",
   "aufgaben": [
+    {
+      "titel": "Waschen und Sechsecke",
+      "status": "fertig",
+      "zeit": "2026-12-28T16:04:22Z"
+    },
     {
       "titel": "Fehlersuche und Tempo",
       "status": "fertig",
@@ -40,9 +45,9 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Form fürs Ende wählen",
+      "titel": "Ende aussuchen",
       "status": "du",
-      "zeit": "2026-12-28T12:55:34Z"
+      "zeit": "2026-12-28T16:04:22Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
