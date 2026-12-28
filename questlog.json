@@ -91,18 +91,18 @@
     },
     {
       "titel": "Fabrik: Rezepte einstellen",
-      "status": "offen",
-      "zeit": "2026-12-28T22:22:01Z"
+      "status": "arbeit",
+      "zeit": "2026-12-28T22:25:11Z"
     },
     {
       "titel": "Mehr Kabel aus Kupfer",
-      "status": "offen",
-      "zeit": "2026-12-28T22:13:14Z"
+      "status": "arbeit",
+      "zeit": "2026-12-28T22:25:11Z"
     },
     {
       "titel": "Neue große Fabrik-Station",
-      "status": "offen",
-      "zeit": "2026-12-28T22:13:14Z"
+      "status": "arbeit",
+      "zeit": "2026-12-28T22:25:11Z"
     }
   ]
 }
