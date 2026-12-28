@@ -5,11 +5,6 @@
   "funkspruch": "Roboter zeigen jetzt Gefühle und reagieren aufs Anstupsen. 18 Töne sind neu. Als Nächstes hörst du sie dir an.",
   "aufgaben": [
     {
-      "titel": "Waschen und Sechsecke",
-      "status": "fertig",
-      "zeit": "2026-12-28T16:04:22Z"
-    },
-    {
       "titel": "Roboter bekommen Stimmen",
       "status": "fertig",
       "zeit": "2026-12-28T20:19:15Z"
@@ -80,19 +75,9 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Forschungsbaum aufräumen",
-      "status": "fertig",
-      "zeit": "2026-12-28T14:30:00Z"
-    },
-    {
       "titel": "Bildrate in den Bereichen",
       "status": "offen",
       "zeit": "2026-12-28T12:55:34Z"
-    },
-    {
-      "titel": "Station von weitem sehen",
-      "status": "fertig",
-      "zeit": "2026-12-28T14:30:00Z"
     },
     {
       "titel": "Töne: was noch dazukommt",
@@ -103,6 +88,21 @@
       "titel": "Bilder für die Steam-Seite",
       "status": "offen",
       "zeit": "2026-12-28T12:55:34Z"
+    },
+    {
+      "titel": "Fabrik: Rezepte einstellen",
+      "status": "arbeit",
+      "zeit": "2026-12-28T22:13:14Z"
+    },
+    {
+      "titel": "Mehr Kabel aus Kupfer",
+      "status": "offen",
+      "zeit": "2026-12-28T22:13:14Z"
+    },
+    {
+      "titel": "Neue große Fabrik-Station",
+      "status": "offen",
+      "zeit": "2026-12-28T22:13:14Z"
     }
   ]
 }
