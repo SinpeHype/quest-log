@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 420,
-  "funkspruch": "Fabrik-Maschinen lassen sich einstellen, Kupfer gibt mehr Kabel. Erste Version, noch nicht fertig getestet. Als Nächstes: Tests und die neue Station.",
+  "schrott": 480,
+  "funkspruch": "Die neue große Station steht, Maschinen lassen sich einstellen, Kabel reichen. Als Nächstes: Niklas wählt, wie die Fabrik besser wird.",
   "aufgaben": [
     {
       "titel": "Roboter bekommen Stimmen",
@@ -38,11 +38,6 @@
       "titel": "Neuer Ort: ja oder nein?",
       "status": "du",
       "zeit": "2026-12-28T12:52:28Z"
-    },
-    {
-      "titel": "Den Entfalter bauen",
-      "status": "fertig",
-      "zeit": "2026-12-28T19:19:43Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
@@ -91,18 +86,23 @@
     },
     {
       "titel": "Fabrik: Rezepte einstellen",
-      "status": "arbeit",
-      "zeit": "2026-12-28T22:25:11Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T22:38:05Z"
     },
     {
       "titel": "Mehr Kabel aus Kupfer",
-      "status": "arbeit",
-      "zeit": "2026-12-28T22:25:11Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T22:38:05Z"
     },
     {
       "titel": "Neue große Fabrik-Station",
-      "status": "arbeit",
-      "zeit": "2026-12-28T22:25:11Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T22:38:05Z"
+    },
+    {
+      "titel": "Fabrik: Ideen auswählen",
+      "status": "du",
+      "zeit": "2026-12-28T22:38:05Z"
     }
   ]
 }
