@@ -1,25 +1,103 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 20,
-  "funkspruch": "Die To-do-Liste ist frisch sortiert. Größte Lücke ist das Ende: Wähle bitte die Form. Als Nächstes räume ich den Forschungsbaum auf.",
+  "schrott": 40,
+  "funkspruch": "Der sinnlose Haken an der Fahrzeugstation ist weg. Dafür wäscht jetzt ein Bogen dein staubiges Shuttle. Als Nächstes: Fehlersuche.",
   "aufgaben": [
-    {"titel": "Ausbau-Paket anspielen", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Töne und Musik anhören", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Ring 1 durchspielen", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Gamepad ausprobieren", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Neuer Ort: ja oder nein?", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Form fürs Ende wählen", "status": "du", "zeit": "2026-12-28T12:55:34Z"},
-    {"titel": "Preise und Tempo anpassen", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Fabrikpreise einstellbar", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Rucksack zeigt seinen Wert", "status": "fertig", "zeit": "2026-12-28T12:55:34Z"},
-    {"titel": "Höhenanzeige im Bild", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Großer Stand lädt schneller", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Fester Speicherort", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Forschungsbaum aufräumen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
-    {"titel": "Bildrate in den Bereichen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
-    {"titel": "Station von weitem sehen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
-    {"titel": "Stille Stellen vertonen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
-    {"titel": "Bilder für die Steam-Seite", "status": "offen", "zeit": "2026-12-28T12:55:34Z"}
+    {
+      "titel": "Fehlersuche und Tempo",
+      "status": "arbeit",
+      "zeit": "2026-12-28T13:47:22Z"
+    },
+    {
+      "titel": "Waschbogen und Gerüste",
+      "status": "fertig",
+      "zeit": "2026-12-28T13:47:22Z"
+    },
+    {
+      "titel": "Ausbau-Paket anspielen",
+      "status": "du",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Töne und Musik anhören",
+      "status": "du",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Ring 1 durchspielen",
+      "status": "du",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Gamepad ausprobieren",
+      "status": "du",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Neuer Ort: ja oder nein?",
+      "status": "du",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Form fürs Ende wählen",
+      "status": "du",
+      "zeit": "2026-12-28T12:55:34Z"
+    },
+    {
+      "titel": "Preise und Tempo anpassen",
+      "status": "offen",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Fabrikpreise einstellbar",
+      "status": "offen",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Rucksack zeigt seinen Wert",
+      "status": "fertig",
+      "zeit": "2026-12-28T12:55:34Z"
+    },
+    {
+      "titel": "Höhenanzeige im Bild",
+      "status": "offen",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Großer Stand lädt schneller",
+      "status": "offen",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Fester Speicherort",
+      "status": "offen",
+      "zeit": "2026-12-28T12:52:28Z"
+    },
+    {
+      "titel": "Forschungsbaum aufräumen",
+      "status": "arbeit",
+      "zeit": "2026-12-28T13:47:22Z"
+    },
+    {
+      "titel": "Bildrate in den Bereichen",
+      "status": "offen",
+      "zeit": "2026-12-28T12:55:34Z"
+    },
+    {
+      "titel": "Station von weitem sehen",
+      "status": "offen",
+      "zeit": "2026-12-28T12:55:34Z"
+    },
+    {
+      "titel": "Stille Stellen vertonen",
+      "status": "offen",
+      "zeit": "2026-12-28T12:55:34Z"
+    },
+    {
+      "titel": "Bilder für die Steam-Seite",
+      "status": "offen",
+      "zeit": "2026-12-28T12:55:34Z"
+    }
   ]
 }
