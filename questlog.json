@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 400,
-  "funkspruch": "Reaktoren sind abgenommen. Es gibt zehn Vorschläge für weitere Töne, zum Beispiel einen kleinen Roboter-Chor. Du wählst per Nummer.",
+  "schrott": 420,
+  "funkspruch": "Roboter zeigen jetzt Gefühle und reagieren aufs Anstupsen. 18 Töne sind neu. Als Nächstes hörst du sie dir an.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -27,7 +27,7 @@
     {
       "titel": "Töne und Musik anhören",
       "status": "du",
-      "zeit": "2026-12-28T12:52:28Z"
+      "zeit": "2026-12-28T21:58:59Z"
     },
     {
       "titel": "Ring 1 durchspielen",
@@ -56,8 +56,8 @@
     },
     {
       "titel": "Roboter zeigen Gefühle",
-      "status": "arbeit",
-      "zeit": "2026-12-28T21:45:54Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T21:58:59Z"
     },
     {
       "titel": "Roboter tragen im Team",
@@ -96,8 +96,8 @@
     },
     {
       "titel": "Töne: was noch dazukommt",
-      "status": "arbeit",
-      "zeit": "2026-12-28T21:45:54Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T21:58:59Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
