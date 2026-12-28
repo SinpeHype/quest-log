@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 340,
-  "funkspruch": "Roboter reden jetzt, jeder mit eigener Stimme. Neue Töne sind drin, die Schleuse ist leiser, Markierungen haben Farben. Bitte einmal anhören.",
+  "schrott": 360,
+  "funkspruch": "Wenn Luft oder Treibstoff knapp werden, klingt es jetzt wie eine echte Warnung. Hör dir die neue Hörprobe an und entscheide über den Sauger.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -96,8 +96,8 @@
     },
     {
       "titel": "Alle Töne überarbeiten",
-      "status": "arbeit",
-      "zeit": "2026-12-28T21:08:38Z"
+      "status": "du",
+      "zeit": "2026-12-28T21:12:04Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
