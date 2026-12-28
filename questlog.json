@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 200,
-  "funkspruch": "Das Ende ist noch einmal neu gedacht, mit vier Bildern. Es wächst jetzt über Stunden mit deiner Fabrik mit. Schau es dir an und sag, was dir gefällt.",
+  "schrott": 220,
+  "funkspruch": "Deine Idee steht: ein neuer, riesiger Roboter aus deiner eigenen Fabrik. Das Konzept mit Bildern ist da. Sag Ja, dann baue ich die erste Testversion.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -45,9 +45,9 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Konzept fürs Ende ansehen",
+      "titel": "Neuen Roboter ansehen",
       "status": "du",
-      "zeit": "2026-12-28T16:26:31Z"
+      "zeit": "2026-12-28T17:01:02Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
