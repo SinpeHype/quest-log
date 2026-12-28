@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 480,
-  "funkspruch": "Die neue große Station steht, Maschinen lassen sich einstellen, Kabel reichen. Als Nächstes: Niklas wählt, wie die Fabrik besser wird.",
+  "schrott": 500,
+  "funkspruch": "Die Fabrik ist jetzt eine echte Halle: Etagen, Wände, Rampen. Ware fällt in Kapseln zur Erde. Als Nächstes probiert Niklas sie aus.",
   "aufgaben": [
     {
       "titel": "Roboter bekommen Stimmen",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Fabrik mit Etagen, Wänden",
-      "status": "arbeit",
-      "zeit": "2026-12-28T22:38:44Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T23:09:49Z"
     }
   ]
 }
