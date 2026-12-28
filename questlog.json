@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 180,
-  "funkspruch": "Das Konzept fürs große Ende ist ausgearbeitet, mit Bildern. Ein erster Test sagt: Der Rechner schafft das. Fünf kleine Entscheidungen warten auf dich.",
+  "schrott": 200,
+  "funkspruch": "Das Ende ist noch einmal neu gedacht, mit vier Bildern. Es wächst jetzt über Stunden mit deiner Fabrik mit. Schau es dir an und sag, was dir gefällt.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
