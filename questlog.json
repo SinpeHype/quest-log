@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 380,
-  "funkspruch": "Jeder Roboter hat jetzt seinen eigenen kleinen Ruf. Waschanlage, Kurier und Schwarm klingen nach Weltraum. Bitte einmal anhören.",
+  "funkspruch": "Die neuen Töne und Roboter-Stimmen sind abgenommen und im Spiel. Als Nächstes fehlen noch die Reaktoren und ein paar Glöckchen.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -95,9 +95,9 @@
       "zeit": "2026-12-28T14:30:00Z"
     },
     {
-      "titel": "Alle Töne überarbeiten",
-      "status": "du",
-      "zeit": "2026-12-28T21:32:12Z"
+      "titel": "Letzte Töne: Reaktoren",
+      "status": "offen",
+      "zeit": "2026-12-28T21:34:46Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
