@@ -1,0 +1,19 @@
+{
+  "spiel": "OrbitCleanup",
+  "ring": "Ring 1 rund",
+  "schrott": 0,
+  "funkspruch": "Das Ausbau-Paket ist im Spiel. Jetzt musst du es anspielen und Ring 1 einmal durchspielen. Danach passe ich Preise und Tempo an.",
+  "aufgaben": [
+    {"titel": "Ausbau-Paket anspielen", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Töne und Musik anhören", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Ring 1 durchspielen", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Gamepad ausprobieren", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Neuer Ort: ja oder nein?", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Preise und Tempo anpassen", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Fabrikpreise einstellbar", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Rucksack zeigt seinen Wert", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Höhenanzeige im Bild", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Großer Stand lädt schneller", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Fester Speicherort", "status": "offen", "zeit": "2026-12-28T12:52:28Z"}
+  ]
+}
