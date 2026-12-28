@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 260,
-  "funkspruch": "Die Form steht fest: der Entfalter. Er klappt am Ziel sechs Arme aus. Jetzt wird er gebaut, dazu die Werft und die Aufgaben der Erde.",
+  "schrott": 280,
+  "funkspruch": "Der Entfalter ist im Spiel: Werft, sechs Aufgaben, sechs Arme. Erste Version, noch ungespielt. Als Nächstes sind alle Geräusche dran.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -20,9 +20,9 @@
       "zeit": "2026-12-28T13:47:22Z"
     },
     {
-      "titel": "Ausbau-Paket anspielen",
+      "titel": "Entfalter & Co. anspielen",
       "status": "du",
-      "zeit": "2026-12-28T12:52:28Z"
+      "zeit": "2026-12-28T19:19:43Z"
     },
     {
       "titel": "Töne und Musik anhören",
@@ -46,8 +46,8 @@
     },
     {
       "titel": "Den Entfalter bauen",
-      "status": "arbeit",
-      "zeit": "2026-12-28T18:03:18Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T19:19:43Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
@@ -95,9 +95,9 @@
       "zeit": "2026-12-28T14:30:00Z"
     },
     {
-      "titel": "Stille Stellen vertonen",
-      "status": "offen",
-      "zeit": "2026-12-28T12:55:34Z"
+      "titel": "Alle Töne überarbeiten",
+      "status": "du",
+      "zeit": "2026-12-28T19:19:43Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
