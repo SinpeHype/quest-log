@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 320,
-  "funkspruch": "Roboter tragen große Teile im Team, und du wählst jetzt selbst, was im Helm markiert ist. Gerade hört sich ein Programm alle Töne an.",
+  "funkspruch": "Alle 212 Töne sind durchgehört, 22 gibt es neu. Hör sie dir an und wähle aus. Roboter tragen jetzt im Team, Markierungen sind wählbar.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -96,8 +96,8 @@
     },
     {
       "titel": "Alle Töne überarbeiten",
-      "status": "arbeit",
-      "zeit": "2026-12-28T19:24:57Z"
+      "status": "du",
+      "zeit": "2026-12-28T19:53:59Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
