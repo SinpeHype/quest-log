@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 280,
-  "funkspruch": "Der Entfalter ist im Spiel: Werft, sechs Aufgaben, sechs Arme. Erste Version, noch ungespielt. Als Nächstes sind alle Geräusche dran.",
+  "schrott": 320,
+  "funkspruch": "Roboter tragen große Teile im Team, und du wählst jetzt selbst, was im Helm markiert ist. Gerade hört sich ein Programm alle Töne an.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -15,9 +15,9 @@
       "zeit": "2026-12-28T14:30:00Z"
     },
     {
-      "titel": "Waschbogen und Gerüste",
+      "titel": "Markierungen wählen",
       "status": "fertig",
-      "zeit": "2026-12-28T13:47:22Z"
+      "zeit": "2026-12-28T19:48:21Z"
     },
     {
       "titel": "Entfalter & Co. anspielen",
@@ -61,8 +61,8 @@
     },
     {
       "titel": "Roboter tragen im Team",
-      "status": "arbeit",
-      "zeit": "2026-12-28T19:24:57Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T19:48:21Z"
     },
     {
       "titel": "Höhenanzeige im Bild",
