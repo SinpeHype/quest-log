@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 380,
-  "funkspruch": "Die neuen Töne und Roboter-Stimmen sind abgenommen und im Spiel. Als Nächstes fehlen noch die Reaktoren und ein paar Glöckchen.",
+  "schrott": 400,
+  "funkspruch": "Die Reaktoren klingen jetzt warm, jeder summt anders. Drucker und Radar bimmeln nicht mehr. Damit ist jede Gruppe einmal durch. Hör mal rein.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -96,8 +96,8 @@
     },
     {
       "titel": "Letzte Töne: Reaktoren",
-      "status": "arbeit",
-      "zeit": "2026-12-28T21:35:32Z"
+      "status": "du",
+      "zeit": "2026-12-28T21:40:34Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
