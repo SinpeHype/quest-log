@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 240,
-  "funkspruch": "Sieben neue Formen für den großen Roboter sind gezeichnet, dazu sechs besondere Aufgaben. Such dir eine Form aus, dann baue ich los.",
+  "schrott": 260,
+  "funkspruch": "Der große Roboter ist neu gezeichnet, diesmal aus unseren echten Maschinen. Drei Formen stehen zur Wahl, danach baue ich los.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -47,7 +47,7 @@
     {
       "titel": "Form für Roboter wählen",
       "status": "du",
-      "zeit": "2026-12-28T17:48:14Z"
+      "zeit": "2026-12-28T17:59:04Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
