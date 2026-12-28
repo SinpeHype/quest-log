@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 40,
-  "funkspruch": "Der sinnlose Haken an der Fahrzeugstation ist weg. Dafür wäscht jetzt ein Bogen dein staubiges Shuttle. Als Nächstes: Fehlersuche.",
+  "schrott": 140,
+  "funkspruch": "Die Station blitzt dir jetzt von weitem zu, oben rechts steht deine Höhe und der Ring läuft flüssiger. Als Nächstes bist du dran: anspielen!",
   "aufgaben": [
     {
       "titel": "Fehlersuche und Tempo",
-      "status": "arbeit",
-      "zeit": "2026-12-28T13:47:22Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T14:30:00Z"
     },
     {
       "titel": "Waschbogen und Gerüste",
@@ -51,8 +51,8 @@
     },
     {
       "titel": "Fabrikpreise einstellbar",
-      "status": "offen",
-      "zeit": "2026-12-28T12:52:28Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T14:30:00Z"
     },
     {
       "titel": "Rucksack zeigt seinen Wert",
@@ -61,8 +61,8 @@
     },
     {
       "titel": "Höhenanzeige im Bild",
-      "status": "offen",
-      "zeit": "2026-12-28T12:52:28Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T14:30:00Z"
     },
     {
       "titel": "Großer Stand lädt schneller",
@@ -76,8 +76,8 @@
     },
     {
       "titel": "Forschungsbaum aufräumen",
-      "status": "arbeit",
-      "zeit": "2026-12-28T13:47:22Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T14:30:00Z"
     },
     {
       "titel": "Bildrate in den Bereichen",
@@ -86,8 +86,8 @@
     },
     {
       "titel": "Station von weitem sehen",
-      "status": "offen",
-      "zeit": "2026-12-28T12:55:34Z"
+      "status": "fertig",
+      "zeit": "2026-12-28T14:30:00Z"
     },
     {
       "titel": "Stille Stellen vertonen",
