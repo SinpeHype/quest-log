@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 320,
-  "funkspruch": "Alle 212 Töne sind durchgehört, 22 gibt es neu. Hör sie dir an und wähle aus. Roboter tragen jetzt im Team, Markierungen sind wählbar.",
+  "schrott": 340,
+  "funkspruch": "Roboter reden jetzt, jeder mit eigener Stimme. Neue Töne sind drin, die Schleuse ist leiser, Markierungen haben Farben. Bitte einmal anhören.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -10,9 +10,9 @@
       "zeit": "2026-12-28T16:04:22Z"
     },
     {
-      "titel": "Fehlersuche und Tempo",
+      "titel": "Roboter bekommen Stimmen",
       "status": "fertig",
-      "zeit": "2026-12-28T14:30:00Z"
+      "zeit": "2026-12-28T20:19:15Z"
     },
     {
       "titel": "Markierungen wählen",
@@ -55,9 +55,9 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Fabrikpreise einstellbar",
+      "titel": "Farben für Markierungen",
       "status": "fertig",
-      "zeit": "2026-12-28T14:30:00Z"
+      "zeit": "2026-12-28T20:19:15Z"
     },
     {
       "titel": "Roboter tragen im Team",
@@ -97,7 +97,7 @@
     {
       "titel": "Alle Töne überarbeiten",
       "status": "du",
-      "zeit": "2026-12-28T19:53:59Z"
+      "zeit": "2026-12-28T20:19:15Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
