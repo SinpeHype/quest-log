@@ -1,19 +1,25 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 0,
-  "funkspruch": "Das Ausbau-Paket ist im Spiel. Jetzt musst du es anspielen und Ring 1 einmal durchspielen. Danach passe ich Preise und Tempo an.",
+  "schrott": 20,
+  "funkspruch": "Die To-do-Liste ist frisch sortiert. Größte Lücke ist das Ende: Wähle bitte die Form. Als Nächstes räume ich den Forschungsbaum auf.",
   "aufgaben": [
     {"titel": "Ausbau-Paket anspielen", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
     {"titel": "Töne und Musik anhören", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
     {"titel": "Ring 1 durchspielen", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
     {"titel": "Gamepad ausprobieren", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
     {"titel": "Neuer Ort: ja oder nein?", "status": "du", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Form fürs Ende wählen", "status": "du", "zeit": "2026-12-28T12:55:34Z"},
     {"titel": "Preise und Tempo anpassen", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
     {"titel": "Fabrikpreise einstellbar", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Rucksack zeigt seinen Wert", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Rucksack zeigt seinen Wert", "status": "fertig", "zeit": "2026-12-28T12:55:34Z"},
     {"titel": "Höhenanzeige im Bild", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
     {"titel": "Großer Stand lädt schneller", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
-    {"titel": "Fester Speicherort", "status": "offen", "zeit": "2026-12-28T12:52:28Z"}
+    {"titel": "Fester Speicherort", "status": "offen", "zeit": "2026-12-28T12:52:28Z"},
+    {"titel": "Forschungsbaum aufräumen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
+    {"titel": "Bildrate in den Bereichen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
+    {"titel": "Station von weitem sehen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
+    {"titel": "Stille Stellen vertonen", "status": "offen", "zeit": "2026-12-28T12:55:34Z"},
+    {"titel": "Bilder für die Steam-Seite", "status": "offen", "zeit": "2026-12-28T12:55:34Z"}
   ]
 }
