@@ -5,11 +5,6 @@
   "funkspruch": "Die Fabrik ist jetzt eine echte Halle: Etagen, Wände, Rampen. Ware fällt in Kapseln zur Erde. Als Nächstes probiert Niklas sie aus.",
   "aufgaben": [
     {
-      "titel": "Roboter bekommen Stimmen",
-      "status": "fertig",
-      "zeit": "2026-12-28T20:19:15Z"
-    },
-    {
       "titel": "Markierungen wählen",
       "status": "fertig",
       "zeit": "2026-12-28T19:48:21Z"
@@ -103,6 +98,11 @@
       "titel": "Fabrik mit Etagen, Wänden",
       "status": "fertig",
       "zeit": "2026-12-28T23:09:49Z"
+    },
+    {
+      "titel": "Fabrik früher, nur mit Geld",
+      "status": "arbeit",
+      "zeit": "2026-12-28T23:15:36Z"
     }
   ]
 }
