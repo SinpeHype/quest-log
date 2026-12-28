@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 160,
-  "funkspruch": "Das große Ende wird neu gedacht: Man soll es sich Stück für Stück erarbeiten. Drei neue Vorschläge warten auf dich.",
+  "schrott": 180,
+  "funkspruch": "Das Konzept fürs große Ende ist ausgearbeitet, mit Bildern. Ein erster Test sagt: Der Rechner schafft das. Fünf kleine Entscheidungen warten auf dich.",
   "aufgaben": [
     {
       "titel": "Waschen und Sechsecke",
@@ -45,9 +45,9 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Ende aussuchen",
+      "titel": "Konzept fürs Ende ansehen",
       "status": "du",
-      "zeit": "2026-12-28T16:04:22Z"
+      "zeit": "2026-12-28T16:26:31Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
