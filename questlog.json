@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1400,
-  "funkspruch": "Der Hammer hat Feierabend: Gebaut wird jetzt mit einem Projektor, der Teile aus Licht zeichnet. Als Nächstes testet Niklas, wie es sich anfühlt.",
+  "funkspruch": "Niklas hat entschieden: Es kommt etwas Neues zum Finden in den Ring. Dazu fehlende Töne, ein fester Speicherort und ein Blick auf die Leistung.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -40,9 +40,9 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Neuer Ort: ja oder nein?",
-      "status": "du",
-      "zeit": "2026-12-28T12:52:28Z"
+      "titel": "Neuer Ort im Ring",
+      "status": "arbeit",
+      "zeit": "2026-12-29T21:41:18Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
@@ -57,17 +57,17 @@
     {
       "titel": "Großer Stand lädt schneller",
       "status": "offen",
-      "zeit": "2026-12-28T12:52:28Z"
+      "zeit": "2026-12-29T21:41:18Z"
     },
     {
       "titel": "Fester Speicherort",
-      "status": "offen",
-      "zeit": "2026-12-28T12:52:28Z"
+      "status": "arbeit",
+      "zeit": "2026-12-29T21:41:18Z"
     },
     {
-      "titel": "Bildrate in den Bereichen",
+      "titel": "Mindestanforderungen",
       "status": "offen",
-      "zeit": "2026-12-28T12:55:34Z"
+      "zeit": "2026-12-29T21:41:18Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
@@ -90,11 +90,6 @@
       "zeit": "2026-12-29T18:20:35Z"
     },
     {
-      "titel": "Große Pfeile beim Bauen",
-      "status": "fertig",
-      "zeit": "2026-12-29T18:20:35Z"
-    },
-    {
       "titel": "Fabrik-Modelle ganz neu",
       "status": "fertig",
       "zeit": "2026-12-29T20:00:06Z"
@@ -103,6 +98,11 @@
       "titel": "Bauen wie in Satisfactory",
       "status": "fertig",
       "zeit": "2026-12-29T20:00:06Z"
+    },
+    {
+      "titel": "Fehlende Töne ergänzen",
+      "status": "arbeit",
+      "zeit": "2026-12-29T21:41:18Z"
     }
   ]
 }
