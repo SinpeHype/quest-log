@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 720,
-  "funkspruch": "Drucker und Presse sind neu, der Anfang ist runder und die Kapsel hat eine Truhe. Als Nächstes: weiter anspielen und Notizen sammeln.",
+  "schrott": 780,
+  "funkspruch": "Die Kapsel hängt jetzt am Müll, die Vorgeschichte hat neue Musik und es gibt drei Spielstände. Als Nächstes: anhören und weiter anspielen.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -70,11 +70,6 @@
       "zeit": "2026-12-29T11:44:48Z"
     },
     {
-      "titel": "Runder Skillbaum",
-      "status": "fertig",
-      "zeit": "2026-12-29T11:44:48Z"
-    },
-    {
       "titel": "Fahrzeuge neu gebaut",
       "status": "fertig",
       "zeit": "2026-12-29T12:01:52Z"
@@ -96,13 +91,18 @@
     },
     {
       "titel": "Kapsel näher am Müll",
-      "status": "arbeit",
-      "zeit": "2026-12-29T13:45:51Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T14:01:26Z"
     },
     {
       "titel": "Vorgeschichte spannender",
-      "status": "arbeit",
-      "zeit": "2026-12-29T13:45:51Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T14:01:26Z"
+    },
+    {
+      "titel": "Drei Spielstände",
+      "status": "fertig",
+      "zeit": "2026-12-29T14:01:26Z"
     }
   ]
 }
