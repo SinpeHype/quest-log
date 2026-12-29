@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1500,
-  "funkspruch": "Die Spielstände haben jetzt ihr eigenes Zuhause, die alten bleiben als Sicherung liegen. Als Nächstes: neue TikToks.",
+  "funkspruch": "Der erste Rohschnitt vom Steam-Trailer ist da. Niklas schaut, wo es langweilig wird. Danach: schöne Szenen und Bilder.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -71,8 +71,8 @@
     },
     {
       "titel": "Steam: Trailer und Bilder",
-      "status": "arbeit",
-      "zeit": "2026-12-29T23:16:23Z"
+      "status": "du",
+      "zeit": "2026-12-29T23:31:23Z"
     },
     {
       "titel": "TikTok: Optimierung",
