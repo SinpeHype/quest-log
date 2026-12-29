@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1400,
-  "funkspruch": "Niklas hat entschieden: Es kommt etwas Neues zum Finden in den Ring. Dazu fehlende Töne, ein fester Speicherort und ein Blick auf die Leistung.",
+  "schrott": 1480,
+  "funkspruch": "Im Ring gibt es Neues zu finden, und beim Laden fegt jetzt der Besen statt Schwarz. Für den festen Speicherort muss Niklas kurz Godot schließen.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -41,8 +41,8 @@
     },
     {
       "titel": "Neuer Ort im Ring",
-      "status": "arbeit",
-      "zeit": "2026-12-29T21:41:18Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T22:20:34Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
@@ -56,23 +56,23 @@
     },
     {
       "titel": "Großer Stand lädt schneller",
-      "status": "offen",
-      "zeit": "2026-12-29T21:41:18Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T22:20:34Z"
     },
     {
       "titel": "Fester Speicherort",
-      "status": "arbeit",
-      "zeit": "2026-12-29T21:41:18Z"
+      "status": "du",
+      "zeit": "2026-12-29T22:20:34Z"
     },
     {
       "titel": "Mindestanforderungen",
-      "status": "offen",
-      "zeit": "2026-12-29T21:41:18Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T22:20:34Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
       "status": "offen",
-      "zeit": "2026-12-28T12:55:34Z"
+      "zeit": "2026-12-29T22:20:34Z"
     },
     {
       "titel": "TikTok: Optimierung",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Fehlende Töne ergänzen",
-      "status": "arbeit",
-      "zeit": "2026-12-29T21:41:18Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T22:20:34Z"
     }
   ]
 }
