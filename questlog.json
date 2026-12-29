@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1380,
-  "funkspruch": "Bänder laufen jetzt gerade oder in Kurven, und die Maschinen bewegen sich mehr. Für den Hammer gibt es vier neue Entwürfe. Niklas wählt.",
+  "schrott": 1400,
+  "funkspruch": "Der Hammer hat Feierabend: Gebaut wird jetzt mit einem Projektor, der Teile aus Licht zeichnet. Als Nächstes testet Niklas, wie es sich anfühlt.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
-      "status": "arbeit",
-      "zeit": "2026-12-29T20:32:37Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T20:52:23Z"
     },
     {
       "titel": "Band: gerade oder Kurve",
