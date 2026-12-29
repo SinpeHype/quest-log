@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 660,
-  "funkspruch": "Zwei Fahrzeuge neu gebaut, alle drei mit neuen Namen. Die Waschanlage ist dreimal so schnell. Jetzt spielt Niklas an und diktiert, was hakt.",
+  "funkspruch": "Niklas hat angespielt und viele Notizen diktiert. Jetzt wird der Anfang glatter, Drucker und Presse bekommen ein neues Aussehen.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -60,21 +60,6 @@
       "zeit": "2026-12-28T12:55:34Z"
     },
     {
-      "titel": "Fabrik mit Etagen, Wänden",
-      "status": "fertig",
-      "zeit": "2026-12-28T23:09:49Z"
-    },
-    {
-      "titel": "Fabrik früher, nur mit Geld",
-      "status": "fertig",
-      "zeit": "2026-12-28T23:45:22Z"
-    },
-    {
-      "titel": "Forschung: mehr Upgrades",
-      "status": "fertig",
-      "zeit": "2026-12-29T10:06:35Z"
-    },
-    {
       "titel": "Upgrades Flotte, Fahrzeuge",
       "status": "fertig",
       "zeit": "2026-12-29T10:24:25Z"
@@ -103,6 +88,21 @@
       "titel": "Fahrzeuge neu gebaut",
       "status": "fertig",
       "zeit": "2026-12-29T12:01:52Z"
+    },
+    {
+      "titel": "Anfang glätten",
+      "status": "arbeit",
+      "zeit": "2026-12-29T13:14:36Z"
+    },
+    {
+      "titel": "Drucker und Presse neu",
+      "status": "arbeit",
+      "zeit": "2026-12-29T13:14:36Z"
+    },
+    {
+      "titel": "Ablagefach in der Kapsel",
+      "status": "arbeit",
+      "zeit": "2026-12-29T13:14:36Z"
     }
   ]
 }
