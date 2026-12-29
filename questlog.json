@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1300,
-  "funkspruch": "Großer Umbau der Fabrik: Förderbänder, Übergänge und alle Maschinen werden neu gebaut, und das Bauen soll sich viel besser anfühlen.",
+  "schrott": 1340,
+  "funkspruch": "Die ganze Fabrik ist neu: alle Maschinen, Bänder und Anschlüsse. Bauen geht jetzt mit blauem Hologramm. Als Nächstes spielt Niklas alles an.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -96,13 +96,13 @@
     },
     {
       "titel": "Fabrik-Modelle ganz neu",
-      "status": "arbeit",
-      "zeit": "2026-12-29T18:23:59Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T20:00:06Z"
     },
     {
       "titel": "Bauen wie in Satisfactory",
-      "status": "arbeit",
-      "zeit": "2026-12-29T18:23:59Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T20:00:06Z"
     }
   ]
 }
