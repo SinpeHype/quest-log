@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1000,
-  "funkspruch": "Upgrades kosten jetzt schön runde Beträge und am Anfang weniger. Werkzeuge klappen erst draußen auf. Als Nächstes: weiter anspielen und das TikTok.",
+  "schrott": 1040,
+  "funkspruch": "Der Magnet lernt Tanks und Batterien und zielt viel gnädiger. Die Presse schluckt nichts mehr mittendrin. Als Nächstes: weiter anspielen und das TikTok.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -60,19 +60,9 @@
       "zeit": "2026-12-28T12:55:34Z"
     },
     {
-      "titel": "Fünf Grafikstufen",
-      "status": "fertig",
-      "zeit": "2026-12-29T14:53:08Z"
-    },
-    {
       "titel": "TikTok: Optimierung",
       "status": "offen",
       "zeit": "2026-12-29T14:53:08Z"
-    },
-    {
-      "titel": "Kapsel gerade, Kiste heil",
-      "status": "fertig",
-      "zeit": "2026-12-29T16:00:29Z"
     },
     {
       "titel": "Hinweise beim Hinschauen",
@@ -103,6 +93,16 @@
       "titel": "Laser braucht Rucksack 5",
       "status": "fertig",
       "zeit": "2026-12-29T16:09:40Z"
+    },
+    {
+      "titel": "Magnet zieht Tanks",
+      "status": "fertig",
+      "zeit": "2026-12-29T16:28:22Z"
+    },
+    {
+      "titel": "Presse: Fehler beim Halten",
+      "status": "fertig",
+      "zeit": "2026-12-29T16:28:22Z"
     }
   ]
 }
