@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 780,
-  "funkspruch": "Die Kapsel hängt jetzt am Müll, die Vorgeschichte hat neue Musik und es gibt drei Spielstände. Als Nächstes: anhören und weiter anspielen.",
+  "schrott": 860,
+  "funkspruch": "Das Spiel startet schneller und läuft im Schrott gut 30 % flüssiger. Die alte Fabrik ist jetzt eine Ruine zum Zusammenhämmern. Als Nächstes: das TikTok.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -60,31 +60,6 @@
       "zeit": "2026-12-28T12:55:34Z"
     },
     {
-      "titel": "Upgrades Flotte, Fahrzeuge",
-      "status": "fertig",
-      "zeit": "2026-12-29T10:24:25Z"
-    },
-    {
-      "titel": "Rein und raus schöner",
-      "status": "fertig",
-      "zeit": "2026-12-29T11:44:48Z"
-    },
-    {
-      "titel": "Fahrzeuge neu gebaut",
-      "status": "fertig",
-      "zeit": "2026-12-29T12:01:52Z"
-    },
-    {
-      "titel": "Anfang glätten",
-      "status": "fertig",
-      "zeit": "2026-12-29T13:38:26Z"
-    },
-    {
-      "titel": "Drucker und Presse neu",
-      "status": "fertig",
-      "zeit": "2026-12-29T13:38:26Z"
-    },
-    {
       "titel": "Ablagefach in der Kapsel",
       "status": "fertig",
       "zeit": "2026-12-29T13:38:26Z"
@@ -103,6 +78,31 @@
       "titel": "Drei Spielstände",
       "status": "fertig",
       "zeit": "2026-12-29T14:01:26Z"
+    },
+    {
+      "titel": "Schneller Start",
+      "status": "fertig",
+      "zeit": "2026-12-29T14:53:08Z"
+    },
+    {
+      "titel": "Alte Fabrik kaputt",
+      "status": "fertig",
+      "zeit": "2026-12-29T14:53:08Z"
+    },
+    {
+      "titel": "Mehr FPS im Schrottfeld",
+      "status": "fertig",
+      "zeit": "2026-12-29T14:53:08Z"
+    },
+    {
+      "titel": "Fünf Grafikstufen",
+      "status": "fertig",
+      "zeit": "2026-12-29T14:53:08Z"
+    },
+    {
+      "titel": "TikTok: Optimierung",
+      "status": "offen",
+      "zeit": "2026-12-29T14:53:08Z"
     }
   ]
 }
