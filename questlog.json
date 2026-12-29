@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 640,
-  "funkspruch": "Schleuse neu, kurzer Weg zur Fabrik, alle Upgrades auf einem Bild. Gerade: zwei Fahrzeuge bekommen eine neue Form.",
+  "schrott": 660,
+  "funkspruch": "Zwei Fahrzeuge neu gebaut, alle drei mit neuen Namen. Die Waschanlage ist dreimal so schnell. Jetzt spielt Niklas an und diktiert, was hakt.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -17,7 +17,7 @@
     {
       "titel": "Ring 1 durchspielen",
       "status": "du",
-      "zeit": "2026-12-28T12:52:28Z"
+      "zeit": "2026-12-29T12:01:52Z"
     },
     {
       "titel": "Gamepad ausprobieren",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Fahrzeuge neu gebaut",
-      "status": "arbeit",
-      "zeit": "2026-12-29T11:44:48Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T12:01:52Z"
     }
   ]
 }
