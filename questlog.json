@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1480,
-  "funkspruch": "Im Ring gibt es Neues zu finden, und beim Laden fegt jetzt der Besen statt Schwarz. Für den festen Speicherort muss Niklas kurz Godot schließen.",
+  "schrott": 1500,
+  "funkspruch": "Die Spielstände haben jetzt ihr eigenes Zuhause, die alten bleiben als Sicherung liegen. Als Nächstes: neue TikToks.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -61,8 +61,8 @@
     },
     {
       "titel": "Fester Speicherort",
-      "status": "du",
-      "zeit": "2026-12-29T22:20:34Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T22:29:16Z"
     },
     {
       "titel": "Mindestanforderungen",
