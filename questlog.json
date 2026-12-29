@@ -70,16 +70,6 @@
       "zeit": "2026-12-29T11:44:48Z"
     },
     {
-      "titel": "Hintertür zur Fabrik",
-      "status": "fertig",
-      "zeit": "2026-12-29T11:44:48Z"
-    },
-    {
-      "titel": "Röhren halb so lang",
-      "status": "fertig",
-      "zeit": "2026-12-29T11:44:48Z"
-    },
-    {
       "titel": "Runder Skillbaum",
       "status": "fertig",
       "zeit": "2026-12-29T11:44:48Z"
@@ -103,6 +93,16 @@
       "titel": "Ablagefach in der Kapsel",
       "status": "fertig",
       "zeit": "2026-12-29T13:38:26Z"
+    },
+    {
+      "titel": "Kapsel näher am Müll",
+      "status": "arbeit",
+      "zeit": "2026-12-29T13:45:51Z"
+    },
+    {
+      "titel": "Vorgeschichte spannender",
+      "status": "arbeit",
+      "zeit": "2026-12-29T13:45:51Z"
     }
   ]
 }
