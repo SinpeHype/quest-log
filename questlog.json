@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 520,
-  "funkspruch": "Die alte Fabrik ist jetzt früh da: Pult reparieren, Strom an, durchatmen. Alles kostet nur noch Geld. Als Nächstes: ausprobieren!",
+  "schrott": 540,
+  "funkspruch": "15 neue Upgrades: bessere Preise, Glücksteile, Rabatt, schnellere Bänder, mehr Solarstrom. Als Nächstes: Niklas schaut drüber.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Forschung: mehr Upgrades",
-      "status": "arbeit",
-      "zeit": "2026-12-29T09:45:14Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T10:06:35Z"
     }
   ]
 }
