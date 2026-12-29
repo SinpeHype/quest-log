@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1260,
-  "funkspruch": "In der alten Fabrik ist jetzt Platz zum Laufen, und die ersten Maschinen kosten nur wenig. Als Nächstes: weiter anspielen und das TikTok.",
+  "funkspruch": "Jetzt bringt aller Schrott dreimal so viel Geld, auch Solarmodule, Tanks und Satelliten. Als Nächstes: weiter anspielen und das TikTok.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -67,7 +67,7 @@
     {
       "titel": "Schrott ist mehr wert",
       "status": "fertig",
-      "zeit": "2026-12-29T17:21:41Z"
+      "zeit": "2026-12-29T18:09:42Z"
     },
     {
       "titel": "Schleusentür der Station",
