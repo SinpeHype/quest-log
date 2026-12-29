@@ -1,18 +1,23 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1340,
-  "funkspruch": "Die ganze Fabrik ist neu: alle Maschinen, Bänder und Anschlüsse. Bauen geht jetzt mit blauem Hologramm. Als Nächstes spielt Niklas alles an.",
+  "schrott": 1380,
+  "funkspruch": "Bänder laufen jetzt gerade oder in Kurven, und die Maschinen bewegen sich mehr. Für den Hammer gibt es vier neue Entwürfe. Niklas wählt.",
   "aufgaben": [
     {
+      "titel": "Werkzeug statt Hammer wählen",
+      "status": "du",
+      "zeit": "2026-12-29T20:20:23Z"
+    },
+    {
       "titel": "Band: gerade oder Kurve",
-      "status": "arbeit",
-      "zeit": "2026-12-29T20:18:09Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T20:20:23Z"
     },
     {
       "titel": "Maschinen lebendiger",
-      "status": "arbeit",
-      "zeit": "2026-12-29T20:18:09Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T20:20:23Z"
     },
     {
       "titel": "Entfalter & Co. anspielen",
