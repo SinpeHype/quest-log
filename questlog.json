@@ -5,6 +5,16 @@
   "funkspruch": "Die ganze Fabrik ist neu: alle Maschinen, Bänder und Anschlüsse. Bauen geht jetzt mit blauem Hologramm. Als Nächstes spielt Niklas alles an.",
   "aufgaben": [
     {
+      "titel": "Band: gerade oder Kurve",
+      "status": "arbeit",
+      "zeit": "2026-12-29T20:18:09Z"
+    },
+    {
+      "titel": "Maschinen lebendiger",
+      "status": "arbeit",
+      "zeit": "2026-12-29T20:18:09Z"
+    },
+    {
       "titel": "Entfalter & Co. anspielen",
       "status": "du",
       "zeit": "2026-12-28T19:19:43Z"
@@ -63,21 +73,6 @@
       "titel": "TikTok: Optimierung",
       "status": "offen",
       "zeit": "2026-12-29T14:53:08Z"
-    },
-    {
-      "titel": "Nachrichten verständlicher",
-      "status": "fertig",
-      "zeit": "2026-12-29T17:42:45Z"
-    },
-    {
-      "titel": "Lampen hinter Wänden aus",
-      "status": "fertig",
-      "zeit": "2026-12-29T17:55:24Z"
-    },
-    {
-      "titel": "Fabrik: Platz am Pult",
-      "status": "fertig",
-      "zeit": "2026-12-29T18:03:57Z"
     },
     {
       "titel": "Erste Maschinen billiger",
