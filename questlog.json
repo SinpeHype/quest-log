@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 860,
-  "funkspruch": "Das Spiel startet schneller und läuft im Schrott gut 30 % flüssiger. Die alte Fabrik ist jetzt eine Ruine zum Zusammenhämmern. Als Nächstes: das TikTok.",
+  "schrott": 940,
+  "funkspruch": "Die Kapsel steht gerade, Schrottwürfel zeigen die Farben ihrer Teile und der Anfang ist günstiger. Als Nächstes: weiter anspielen und das TikTok.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -60,26 +60,6 @@
       "zeit": "2026-12-28T12:55:34Z"
     },
     {
-      "titel": "Ablagefach in der Kapsel",
-      "status": "fertig",
-      "zeit": "2026-12-29T13:38:26Z"
-    },
-    {
-      "titel": "Kapsel näher am Müll",
-      "status": "fertig",
-      "zeit": "2026-12-29T14:01:26Z"
-    },
-    {
-      "titel": "Vorgeschichte spannender",
-      "status": "fertig",
-      "zeit": "2026-12-29T14:01:26Z"
-    },
-    {
-      "titel": "Drei Spielstände",
-      "status": "fertig",
-      "zeit": "2026-12-29T14:01:26Z"
-    },
-    {
       "titel": "Schneller Start",
       "status": "fertig",
       "zeit": "2026-12-29T14:53:08Z"
@@ -103,6 +83,26 @@
       "titel": "TikTok: Optimierung",
       "status": "offen",
       "zeit": "2026-12-29T14:53:08Z"
+    },
+    {
+      "titel": "Kapsel gerade, Kiste heil",
+      "status": "fertig",
+      "zeit": "2026-12-29T16:00:29Z"
+    },
+    {
+      "titel": "Hinweise beim Hinschauen",
+      "status": "fertig",
+      "zeit": "2026-12-29T16:00:29Z"
+    },
+    {
+      "titel": "Würfel in echten Farben",
+      "status": "fertig",
+      "zeit": "2026-12-29T16:00:29Z"
+    },
+    {
+      "titel": "Günstigere Startpreise",
+      "status": "fertig",
+      "zeit": "2026-12-29T16:00:29Z"
     }
   ]
 }
