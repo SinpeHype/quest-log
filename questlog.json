@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1100,
-  "funkspruch": "Die Luft in der alten Station ist jetzt viel schneller repariert, und der Jetpack tankt schon ab Strom. Als Nächstes: weiter anspielen und das TikTok.",
+  "schrott": 1120,
+  "funkspruch": "Jedes Schrottteil bringt jetzt mehr Geld, eine Schraube 3 statt 1 Cent. Als Nächstes: weiter anspielen, Preise nachstellen und das TikTok.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -65,11 +65,6 @@
       "zeit": "2026-12-29T14:53:08Z"
     },
     {
-      "titel": "Runde Upgrade-Preise",
-      "status": "fertig",
-      "zeit": "2026-12-29T16:09:40Z"
-    },
-    {
       "titel": "Werkzeuge erst draußen",
       "status": "fertig",
       "zeit": "2026-12-29T16:09:40Z"
@@ -103,6 +98,11 @@
       "titel": "Luft-Reparatur billiger",
       "status": "fertig",
       "zeit": "2026-12-29T17:06:03Z"
+    },
+    {
+      "titel": "Schrott ist mehr wert",
+      "status": "fertig",
+      "zeit": "2026-12-29T17:21:41Z"
     }
   ]
 }
