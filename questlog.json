@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1260,
-  "funkspruch": "Jetzt bringt aller Schrott dreimal so viel Geld, auch Solarmodule, Tanks und Satelliten. Als Nächstes: weiter anspielen und das TikTok.",
+  "schrott": 1300,
+  "funkspruch": "Förderbänder laufen jetzt sauber in jede Anlage, und große Pfeile zeigen beim Bauen Ein- und Ausgänge. Als Nächstes: weiter anspielen.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -65,16 +65,6 @@
       "zeit": "2026-12-29T14:53:08Z"
     },
     {
-      "titel": "Schrott ist mehr wert",
-      "status": "fertig",
-      "zeit": "2026-12-29T18:09:42Z"
-    },
-    {
-      "titel": "Schleusentür der Station",
-      "status": "fertig",
-      "zeit": "2026-12-29T17:42:45Z"
-    },
-    {
       "titel": "Station: zuerst die Luft",
       "status": "fertig",
       "zeit": "2026-12-29T17:42:45Z"
@@ -103,6 +93,16 @@
       "titel": "Erste Maschinen billiger",
       "status": "fertig",
       "zeit": "2026-12-29T18:03:57Z"
+    },
+    {
+      "titel": "Förderbänder sitzen sauber",
+      "status": "fertig",
+      "zeit": "2026-12-29T18:20:35Z"
+    },
+    {
+      "titel": "Große Pfeile beim Bauen",
+      "status": "fertig",
+      "zeit": "2026-12-29T18:20:35Z"
     }
   ]
 }
