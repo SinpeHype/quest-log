@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 560,
-  "funkspruch": "Kuriere haben jetzt einen Rucksack, jeder Roboter und jedes Fahrzeug eigene Upgrades. Als Nächstes: schöner rein und raus.",
+  "schrott": 640,
+  "funkspruch": "Schleuse neu, kurzer Weg zur Fabrik, alle Upgrades auf einem Bild. Gerade: zwei Fahrzeuge bekommen eine neue Form.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -60,21 +60,6 @@
       "zeit": "2026-12-28T12:55:34Z"
     },
     {
-      "titel": "Fabrik: Rezepte einstellen",
-      "status": "fertig",
-      "zeit": "2026-12-28T22:38:05Z"
-    },
-    {
-      "titel": "Mehr Kabel aus Kupfer",
-      "status": "fertig",
-      "zeit": "2026-12-28T22:38:05Z"
-    },
-    {
-      "titel": "Neue große Fabrik-Station",
-      "status": "fertig",
-      "zeit": "2026-12-28T22:38:05Z"
-    },
-    {
       "titel": "Fabrik mit Etagen, Wänden",
       "status": "fertig",
       "zeit": "2026-12-28T23:09:49Z"
@@ -96,13 +81,28 @@
     },
     {
       "titel": "Rein und raus schöner",
-      "status": "arbeit",
-      "zeit": "2026-12-29T10:24:25Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T11:44:48Z"
     },
     {
       "titel": "Hintertür zur Fabrik",
-      "status": "offen",
-      "zeit": "2026-12-29T10:24:25Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T11:44:48Z"
+    },
+    {
+      "titel": "Röhren halb so lang",
+      "status": "fertig",
+      "zeit": "2026-12-29T11:44:48Z"
+    },
+    {
+      "titel": "Runder Skillbaum",
+      "status": "fertig",
+      "zeit": "2026-12-29T11:44:48Z"
+    },
+    {
+      "titel": "Fahrzeuge neu gebaut",
+      "status": "arbeit",
+      "zeit": "2026-12-29T11:44:48Z"
     }
   ]
 }
