@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 540,
-  "funkspruch": "15 neue Upgrades: bessere Preise, Glücksteile, Rabatt, schnellere Bänder, mehr Solarstrom. Als Nächstes: Niklas schaut drüber.",
+  "schrott": 560,
+  "funkspruch": "Kuriere haben jetzt einen Rucksack, jeder Roboter und jedes Fahrzeug eigene Upgrades. Als Nächstes: schöner rein und raus.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -35,16 +35,6 @@
       "zeit": "2026-12-28T12:52:28Z"
     },
     {
-      "titel": "Roboter zeigen Gefühle",
-      "status": "fertig",
-      "zeit": "2026-12-28T21:58:59Z"
-    },
-    {
-      "titel": "Roboter tragen im Team",
-      "status": "fertig",
-      "zeit": "2026-12-28T19:48:21Z"
-    },
-    {
       "titel": "TikTok Clip 5 ansehen",
       "status": "du",
       "zeit": "2026-12-28T20:34:23Z"
@@ -63,11 +53,6 @@
       "titel": "Bildrate in den Bereichen",
       "status": "offen",
       "zeit": "2026-12-28T12:55:34Z"
-    },
-    {
-      "titel": "Töne: was noch dazukommt",
-      "status": "fertig",
-      "zeit": "2026-12-28T21:58:59Z"
     },
     {
       "titel": "Bilder für die Steam-Seite",
@@ -103,6 +88,21 @@
       "titel": "Forschung: mehr Upgrades",
       "status": "fertig",
       "zeit": "2026-12-29T10:06:35Z"
+    },
+    {
+      "titel": "Upgrades Flotte, Fahrzeuge",
+      "status": "fertig",
+      "zeit": "2026-12-29T10:24:25Z"
+    },
+    {
+      "titel": "Rein und raus schöner",
+      "status": "arbeit",
+      "zeit": "2026-12-29T10:24:25Z"
+    },
+    {
+      "titel": "Hintertür zur Fabrik",
+      "status": "offen",
+      "zeit": "2026-12-29T10:24:25Z"
     }
   ]
 }
