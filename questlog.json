@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 660,
-  "funkspruch": "Niklas hat angespielt und viele Notizen diktiert. Jetzt wird der Anfang glatter, Drucker und Presse bekommen ein neues Aussehen.",
+  "schrott": 720,
+  "funkspruch": "Drucker und Presse sind neu, der Anfang ist runder und die Kapsel hat eine Truhe. Als Nächstes: weiter anspielen und Notizen sammeln.",
   "aufgaben": [
     {
       "titel": "Entfalter & Co. anspielen",
@@ -91,18 +91,18 @@
     },
     {
       "titel": "Anfang glätten",
-      "status": "arbeit",
-      "zeit": "2026-12-29T13:14:36Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T13:38:26Z"
     },
     {
       "titel": "Drucker und Presse neu",
-      "status": "arbeit",
-      "zeit": "2026-12-29T13:14:36Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T13:38:26Z"
     },
     {
       "titel": "Ablagefach in der Kapsel",
-      "status": "arbeit",
-      "zeit": "2026-12-29T13:14:36Z"
+      "status": "fertig",
+      "zeit": "2026-12-29T13:38:26Z"
     }
   ]
 }
