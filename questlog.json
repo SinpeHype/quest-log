@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1500,
-  "funkspruch": "Die ersten 12 Sekunden vom neuen Trailer sind da, schnell und bunt. Niklas schaut, ob sie packen und die Musik passt. Dann kommt der Rest.",
+  "funkspruch": "Der Trailer wird ganz neu geschnitten: neue Musik mit harten Schlägen, und jede Bewegung geht im nächsten Bild weiter.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -71,8 +71,8 @@
     },
     {
       "titel": "Steam: Trailer und Bilder",
-      "status": "du",
-      "zeit": "2026-12-30T00:07:06Z"
+      "status": "arbeit",
+      "zeit": "2026-12-30T00:16:27Z"
     },
     {
       "titel": "TikTok: Optimierung",
