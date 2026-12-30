@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1500,
-  "funkspruch": "Trailer Probe 10 ist da: jetzt mit allen drei Fahrzeugen und wieder scharfem Hintergrund. Niklas schaut rein, danach kommen die Steam-Bilder.",
+  "funkspruch": "Der Trailer passt! Jetzt entstehen die Bilder für die Steam-Seite: Screenshots und das große Hauptbild.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -71,8 +71,8 @@
     },
     {
       "titel": "Steam: Trailer und Bilder",
-      "status": "du",
-      "zeit": "2026-12-30T12:09:48Z"
+      "status": "arbeit",
+      "zeit": "2026-12-30T12:16:10Z"
     },
     {
       "titel": "TikTok: Optimierung",
