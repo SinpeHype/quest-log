@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1760,
-  "funkspruch": "Die ersten Upgrades sind jetzt richtig stark, der Laser kostet 10 $ und hat keine Sperre mehr. Aufrüsten ist nun schneller als Sparen.",
+  "schrott": 1780,
+  "funkspruch": "Greifen hat jetzt einen Rhythmus: Taste halten, schneller werden, jedes Teil spielt einen Ton. Der Magnet ist auch stärker. Bitte einmal anhören.",
   "aufgaben": [
     {
       "titel": "Spieltester bis zur Station",
@@ -30,9 +30,9 @@
       "zeit": "2026-12-30T23:02:54Z"
     },
     {
-      "titel": "Nichts zum Durchlaufen",
+      "titel": "Greifen im Rhythmus",
       "status": "fertig",
-      "zeit": "2026-12-30T18:08:19Z"
+      "zeit": "2026-12-30T23:45:07Z"
     },
     {
       "titel": "Menü & Einstellungen testen",
