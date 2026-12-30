@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1700,
-  "funkspruch": "In der Kapsel-Presse liegt jetzt richtig zerknüllter Schrott statt Klötze. Vor der Steam-Seite wird der Trailer neu gefilmt.",
+  "schrott": 1720,
+  "funkspruch": "Ein Testspieler spielt jetzt allein bis zur reparierten Station: rund 30 Minuten. Er fand gleich einen falschen Hinweis. Als Nächstes die Fabrik.",
   "aufgaben": [
     {
-      "titel": "Spieltester: erste Stunde",
-      "status": "arbeit",
-      "zeit": "2026-12-30T21:21:23Z"
+      "titel": "Spieltester bis zur Station",
+      "status": "fertig",
+      "zeit": "2026-12-30T21:59:56Z"
     },
     {
       "titel": "Brocken in der Presse",
@@ -85,9 +85,9 @@
       "zeit": "2026-12-29T22:20:34Z"
     },
     {
-      "titel": "Fester Speicherort",
-      "status": "fertig",
-      "zeit": "2026-12-29T22:29:16Z"
+      "titel": "Spieltester: Fabrik",
+      "status": "offen",
+      "zeit": "2026-12-30T21:59:56Z"
     },
     {
       "titel": "Steam: Texte",
