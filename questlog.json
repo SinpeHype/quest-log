@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1500,
-  "funkspruch": "Trailer Probe 7: Die Schnitte sitzen jetzt auf der Musik, schiefe Töne sind raus. Jetzt ist Niklas mit Anschauen dran.",
+  "funkspruch": "Trailer Probe 9 ist da: Musik sauberer, Hände, Magnet und Verkaufen neu gedreht. Niklas schaut und hört rein, danach kommen die Steam-Bilder.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -72,7 +72,7 @@
     {
       "titel": "Steam: Trailer und Bilder",
       "status": "du",
-      "zeit": "2026-12-30T10:16:40Z"
+      "zeit": "2026-12-30T11:56:09Z"
     },
     {
       "titel": "TikTok: Optimierung",
