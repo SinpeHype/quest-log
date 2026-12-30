@@ -1,18 +1,23 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1560,
-  "funkspruch": "Neues TikTok ist geschnitten: Das Spiel zeigt, wie es schummelt, um flüssig zu laufen. Jetzt ansehen, Musik wählen, posten.",
+  "schrott": 1580,
+  "funkspruch": "Das Studio hat einen Vorspann, der Titel den neuen Schriftzug. Vier Bewegtbilder für die Steam-Seite sind geschnitten. Jetzt anschauen.",
   "aufgaben": [
+    {
+      "titel": "Vorspann & Logo ansehen",
+      "status": "du",
+      "zeit": "2026-12-30T16:52:26Z"
+    },
+    {
+      "titel": "Steam: Bewegtbilder",
+      "status": "fertig",
+      "zeit": "2026-12-30T16:52:26Z"
+    },
     {
       "titel": "Projektor statt Hammer",
       "status": "fertig",
       "zeit": "2026-12-29T20:52:23Z"
-    },
-    {
-      "titel": "Band: gerade oder Kurve",
-      "status": "fertig",
-      "zeit": "2026-12-29T20:20:23Z"
     },
     {
       "titel": "Maschinen lebendiger",
@@ -98,11 +103,6 @@
       "titel": "Bauen wie in Satisfactory",
       "status": "fertig",
       "zeit": "2026-12-29T20:00:06Z"
-    },
-    {
-      "titel": "Fehlende Töne ergänzen",
-      "status": "fertig",
-      "zeit": "2026-12-29T22:20:34Z"
     }
   ]
 }
