@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1500,
-  "funkspruch": "Neues Logo: Im O dreht sich die Erde und taut auf, ein Satellit dockt an. Es ist in den Steam-Bildern und am Ende vom Trailer. Niklas schaut drüber.",
+  "schrott": 1520,
+  "funkspruch": "Trailer, Bilder und Logo sind fertig. Die Texte für die Steam-Seite sind geschrieben, Niklas liest drüber. Danach warten wir auf Steam.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -65,14 +65,14 @@
       "zeit": "2026-12-29T22:29:16Z"
     },
     {
-      "titel": "Mindestanforderungen",
-      "status": "fertig",
-      "zeit": "2026-12-29T22:20:34Z"
+      "titel": "Steam: Texte lesen",
+      "status": "du",
+      "zeit": "2026-12-30T15:13:46Z"
     },
     {
       "titel": "Steam: Trailer und Bilder",
-      "status": "du",
-      "zeit": "2026-12-30T13:15:37Z"
+      "status": "fertig",
+      "zeit": "2026-12-30T15:13:46Z"
     },
     {
       "titel": "TikTok: Optimierung",
