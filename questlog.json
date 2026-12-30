@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1580,
-  "funkspruch": "Das Studio hat einen Vorspann, der Titel den neuen Schriftzug. Vier Bewegtbilder für die Steam-Seite sind geschnitten. Jetzt anschauen.",
+  "schrott": 1600,
+  "funkspruch": "Vorspann und Ladebild sind jetzt eins: Die Naht am Aufnäher ist der Ladebalken. Die Rakete fliegt flüssig. Als Nächstes schaut Niklas drüber.",
   "aufgaben": [
     {
       "titel": "Vorspann & Logo ansehen",
       "status": "du",
-      "zeit": "2026-12-30T16:52:26Z"
+      "zeit": "2026-12-30T17:01:21Z"
     },
     {
       "titel": "Steam: Bewegtbilder",
