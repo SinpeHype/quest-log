@@ -1,9 +1,14 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1600,
-  "funkspruch": "Vorspann und Ladebild sind jetzt eins: Die Naht am Aufnäher ist der Ladebalken. Die Rakete fliegt flüssig. Als Nächstes schaut Niklas drüber.",
+  "schrott": 1620,
+  "funkspruch": "Das Spiel startet jetzt wie ein fertiges: aufgeräumtes Menü, mehr Einstellungen, Testsachen versteckt. Als Nächstes schaut Niklas drüber.",
   "aufgaben": [
+    {
+      "titel": "Menü & Einstellungen testen",
+      "status": "du",
+      "zeit": "2026-12-30T17:29:30Z"
+    },
     {
       "titel": "Vorspann & Logo ansehen",
       "status": "du",
@@ -96,11 +101,6 @@
     },
     {
       "titel": "Fabrik-Modelle ganz neu",
-      "status": "fertig",
-      "zeit": "2026-12-29T20:00:06Z"
-    },
-    {
-      "titel": "Bauen wie in Satisfactory",
       "status": "fertig",
       "zeit": "2026-12-29T20:00:06Z"
     }
