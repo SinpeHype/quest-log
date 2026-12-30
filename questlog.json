@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1500,
-  "funkspruch": "Trailer passt! Die ersten Steam-Bilder sind da: Hauptbild mit Astronaut und Sonne, dazu 11 Screenshots. Jetzt schaut Niklas drüber.",
+  "funkspruch": "Neues Logo: Im O dreht sich die Erde und taut auf, ein Satellit dockt an. Es ist in den Steam-Bildern und am Ende vom Trailer. Niklas schaut drüber.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -72,7 +72,7 @@
     {
       "titel": "Steam: Trailer und Bilder",
       "status": "du",
-      "zeit": "2026-12-30T12:59:19Z"
+      "zeit": "2026-12-30T13:15:37Z"
     },
     {
       "titel": "TikTok: Optimierung",
