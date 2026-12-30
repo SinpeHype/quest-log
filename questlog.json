@@ -1,13 +1,18 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1680,
-  "funkspruch": "Die neuen Ballen sind im Spiel: zerknüllter Schrott mit Stahlbändern, je Sorte anders und mischbar. Als Nächstes spielt Niklas es an.",
+  "schrott": 1700,
+  "funkspruch": "In der Kapsel-Presse liegt jetzt richtig zerknüllter Schrott statt Klötze. Vor der Steam-Seite wird der Trailer neu gefilmt.",
   "aufgaben": [
     {
       "titel": "Brocken in der Presse",
-      "status": "du",
-      "zeit": "2026-12-30T20:42:48Z"
+      "status": "fertig",
+      "zeit": "2026-12-30T20:48:06Z"
+    },
+    {
+      "titel": "Trailer neu filmen",
+      "status": "offen",
+      "zeit": "2026-12-30T20:48:06Z"
     },
     {
       "titel": "Schönere Ballen",
@@ -38,11 +43,6 @@
       "titel": "Steam: Bewegtbilder",
       "status": "fertig",
       "zeit": "2026-12-30T16:52:26Z"
-    },
-    {
-      "titel": "Projektor statt Hammer",
-      "status": "fertig",
-      "zeit": "2026-12-29T20:52:23Z"
     },
     {
       "titel": "Entfalter & Co. anspielen",
