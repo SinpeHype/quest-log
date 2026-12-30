@@ -5,6 +5,11 @@
   "funkspruch": "In der Kapsel-Presse liegt jetzt richtig zerknüllter Schrott statt Klötze. Vor der Steam-Seite wird der Trailer neu gefilmt.",
   "aufgaben": [
     {
+      "titel": "Spieltester: erste Stunde",
+      "status": "arbeit",
+      "zeit": "2026-12-30T21:21:23Z"
+    },
+    {
       "titel": "Brocken in der Presse",
       "status": "fertig",
       "zeit": "2026-12-30T20:48:06Z"
@@ -63,11 +68,6 @@
       "titel": "Gamepad ausprobieren",
       "status": "du",
       "zeit": "2026-12-28T12:52:28Z"
-    },
-    {
-      "titel": "Neuer Ort im Ring",
-      "status": "fertig",
-      "zeit": "2026-12-29T22:20:34Z"
     },
     {
       "titel": "Preise und Tempo anpassen",
