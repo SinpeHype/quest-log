@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1500,
-  "funkspruch": "Der neue Trailer ist da: 25 Sekunden, neue Musik, und aus einem Stück Schrott wird ein Roboter. Niklas schaut, ob er packt.",
+  "funkspruch": "Neuer Trailer: Er zeigt das Spiel in sechs Schritten, mit Werkzeugen, Forschungsbaum und allen Robotern. Niklas schaut ihn an.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -71,8 +71,8 @@
     },
     {
       "titel": "Steam: Trailer und Bilder",
-      "status": "arbeit",
-      "zeit": "2026-12-30T08:27:34Z"
+      "status": "du",
+      "zeit": "2026-12-30T08:35:41Z"
     },
     {
       "titel": "TikTok: Optimierung",
