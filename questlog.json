@@ -5,6 +5,11 @@
   "funkspruch": "Die neuen Ballen sind im Spiel: zerknüllter Schrott mit Stahlbändern, je Sorte anders und mischbar. Als Nächstes spielt Niklas es an.",
   "aufgaben": [
     {
+      "titel": "Brocken in der Presse",
+      "status": "arbeit",
+      "zeit": "2026-12-30T20:40:47Z"
+    },
+    {
       "titel": "Schönere Ballen",
       "status": "fertig",
       "zeit": "2026-12-30T20:38:02Z"
@@ -38,11 +43,6 @@
       "titel": "Projektor statt Hammer",
       "status": "fertig",
       "zeit": "2026-12-29T20:52:23Z"
-    },
-    {
-      "titel": "Maschinen lebendiger",
-      "status": "fertig",
-      "zeit": "2026-12-29T20:20:23Z"
     },
     {
       "titel": "Entfalter & Co. anspielen",
