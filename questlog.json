@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1720,
-  "funkspruch": "Ein Testspieler spielt jetzt allein bis zur reparierten Station: rund 30 Minuten. Er fand gleich einen falschen Hinweis. Als Nächstes die Fabrik.",
+  "schrott": 1740,
+  "funkspruch": "Der Jetpack füllt sich jetzt beim Schweben langsam auf. Die Testspieler sind damit rund 3 Minuten früher in der heilen Station. Offen: Preis vom Laser.",
   "aufgaben": [
     {
       "titel": "Spieltester bis zur Station",
@@ -11,8 +11,8 @@
     },
     {
       "titel": "Jetpack füllt sich auf",
-      "status": "arbeit",
-      "zeit": "2026-12-30T22:06:47Z"
+      "status": "fertig",
+      "zeit": "2026-12-30T22:22:27Z"
     },
     {
       "titel": "Trailer neu filmen",
@@ -90,9 +90,9 @@
       "zeit": "2026-12-30T21:59:56Z"
     },
     {
-      "titel": "Steam: Texte",
-      "status": "fertig",
-      "zeit": "2026-12-30T15:15:47Z"
+      "titel": "Schwierigkeit und Ironman",
+      "status": "offen",
+      "zeit": "2026-12-30T22:22:27Z"
     },
     {
       "titel": "Steam: Trailer und Bilder",
