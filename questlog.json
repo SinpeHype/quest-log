@@ -5,6 +5,11 @@
   "funkspruch": "Würfel sind Geschichte: Es gibt nur noch Ballen, fünfmal so groß. Kuriere tragen mit Upgrade bis zu fünf. Als Nächstes spielt Niklas es an.",
   "aufgaben": [
     {
+      "titel": "Schönere Ballen",
+      "status": "arbeit",
+      "zeit": "2026-12-30T20:01:02Z"
+    },
+    {
       "titel": "Nur noch eine Art Ballen",
       "status": "fertig",
       "zeit": "2026-12-30T19:47:33Z"
@@ -98,11 +103,6 @@
       "titel": "TikTok Clip 8 ansehen",
       "status": "du",
       "zeit": "2026-12-30T16:22:33Z"
-    },
-    {
-      "titel": "Förderbänder sitzen sauber",
-      "status": "fertig",
-      "zeit": "2026-12-29T18:20:35Z"
     }
   ]
 }
