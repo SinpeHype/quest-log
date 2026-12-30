@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1520,
-  "funkspruch": "Trailer, Bilder und Logo sind fertig. Die Texte für die Steam-Seite sind geschrieben, Niklas liest drüber. Danach warten wir auf Steam.",
+  "schrott": 1540,
+  "funkspruch": "Trailer, Bilder und Texte für die Steam-Seite stehen. Jetzt warten wir auf die Prüfung bei Steam. Als Nächstes: Ring 1 durchspielen.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -65,9 +65,9 @@
       "zeit": "2026-12-29T22:29:16Z"
     },
     {
-      "titel": "Steam: Texte lesen",
-      "status": "du",
-      "zeit": "2026-12-30T15:13:46Z"
+      "titel": "Steam: Texte",
+      "status": "fertig",
+      "zeit": "2026-12-30T15:15:47Z"
     },
     {
       "titel": "Steam: Trailer und Bilder",
