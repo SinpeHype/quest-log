@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
   "schrott": 1500,
-  "funkspruch": "Neuer Trailer: Er zeigt das Spiel in sechs Schritten, mit Werkzeugen, Forschungsbaum und allen Robotern. Niklas schaut ihn an.",
+  "funkspruch": "Trailer Probe 4 ist da: ganz viel Müll am Anfang, alle Roboter, die neue Fabrik und ein neues Finale. Jetzt schaut Niklas ihn an.",
   "aufgaben": [
     {
       "titel": "Projektor statt Hammer",
@@ -71,8 +71,8 @@
     },
     {
       "titel": "Steam: Trailer und Bilder",
-      "status": "arbeit",
-      "zeit": "2026-12-30T09:08:31Z"
+      "status": "du",
+      "zeit": "2026-12-30T09:21:05Z"
     },
     {
       "titel": "TikTok: Optimierung",
