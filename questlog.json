@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1740,
-  "funkspruch": "Der Jetpack füllt sich jetzt beim Schweben langsam auf. Die Testspieler sind damit rund 3 Minuten früher in der heilen Station. Offen: Preis vom Laser.",
+  "schrott": 1760,
+  "funkspruch": "Die ersten Upgrades sind jetzt richtig stark, der Laser kostet 10 $ und hat keine Sperre mehr. Aufrüsten ist nun schneller als Sparen.",
   "aufgaben": [
     {
       "titel": "Spieltester bis zur Station",
@@ -25,9 +25,9 @@
       "zeit": "2026-12-30T20:38:02Z"
     },
     {
-      "titel": "Nur noch eine Art Ballen",
+      "titel": "Upgrades stärker, Laser 10 $",
       "status": "fertig",
-      "zeit": "2026-12-30T19:47:33Z"
+      "zeit": "2026-12-30T23:02:54Z"
     },
     {
       "titel": "Nichts zum Durchlaufen",
