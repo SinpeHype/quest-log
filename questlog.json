@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1840,
-  "funkspruch": "Das ganze Spiel ist jetzt dunkelblau, erste Version. Alle Fenster sind wieder gut lesbar. Niklas schaut es sich an, der Testspieler prüft das Tempo.",
+  "schrott": 1860,
+  "funkspruch": "Kapsel und Wohnraum sind jetzt dunkelblau mit warmem Licht. Alle Tests sauber, die Windows-Fassung ist gebaut. Als Nächstes testet Niklas sie.",
   "aufgaben": [
     {
-      "titel": "Jetpack füllt sich auf",
-      "status": "fertig",
-      "zeit": "2026-12-30T22:22:27Z"
+      "titel": "Auf Windows testen",
+      "status": "du",
+      "zeit": "2026-12-31T11:20:10Z"
     },
     {
       "titel": "Trailer neu filmen",
@@ -75,9 +75,9 @@
       "zeit": "2026-12-28T20:34:23Z"
     },
     {
-      "titel": "Großer Stand lädt schneller",
+      "titel": "Dunkelblaue Räume",
       "status": "fertig",
-      "zeit": "2026-12-29T22:20:34Z"
+      "zeit": "2026-12-31T11:20:10Z"
     },
     {
       "titel": "Spieltester: Fabrik",
