@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2420,
-  "funkspruch": "Der Cracker hat jetzt kleine Hände, Kuriere docken richtig an und der Schrottplatz hängt am Dock. Als Nächstes: Niklas spielt alles Neue an.",
+  "schrott": 2440,
+  "funkspruch": "Die Schiffs-KI erklärt jetzt, wofür Wracks gut sind. Für den roten Faden nach dem Tutorial gibt es einen Vorschlag, Niklas entscheidet.",
   "aufgaben": [
     {
       "titel": "Auf Windows testen",
@@ -60,16 +60,6 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "Observatorium: Aufbau, Stuhl",
-      "status": "fertig",
-      "zeit": "2026-12-31T17:44:55Z"
-    },
-    {
-      "titel": "Eis an kurzer Röhre",
-      "status": "fertig",
-      "zeit": "2026-12-31T17:44:55Z"
-    },
-    {
       "titel": "Teile immer greifbar",
       "status": "fertig",
       "zeit": "2026-12-31T17:44:55Z"
@@ -103,6 +93,16 @@
       "titel": "Cracker räumt selbst auf",
       "status": "fertig",
       "zeit": "2026-12-31T19:41:47Z"
+    },
+    {
+      "titel": "Hinweis zu den Wracks",
+      "status": "fertig",
+      "zeit": "2026-12-31T19:46:18Z"
+    },
+    {
+      "titel": "Roter Faden nach Tutorial",
+      "status": "du",
+      "zeit": "2026-12-31T19:46:18Z"
     }
   ]
 }
