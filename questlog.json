@@ -1,18 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2320,
-  "funkspruch": "Das Erdlicht steigt am Anfang schneller, der Ring an der Station ist halb so dick. Als Nächstes: Niklas testet, ob es voll genug aussieht.",
+  "schrott": 2340,
+  "funkspruch": "Der Scanner findet nur noch eine Blackbox alle 10 Minuten, falsche Schnipsel nahe der Station sind weg. Als Nächstes: Niklas spielt es an.",
   "aufgaben": [
     {
       "titel": "Zwei Pressen, zwei Namen",
       "status": "fertig",
       "zeit": "2026-12-31T16:52:08Z"
-    },
-    {
-      "titel": "Schachkönig gedruckt",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:44:32Z"
     },
     {
       "titel": "Auf Windows testen",
@@ -103,6 +98,11 @@
       "titel": "Erdlicht und dünner Ring",
       "status": "fertig",
       "zeit": "2026-12-31T17:58:08Z"
+    },
+    {
+      "titel": "Scanner und Schnipsel",
+      "status": "fertig",
+      "zeit": "2026-12-31T18:32:44Z"
     }
   ]
 }
