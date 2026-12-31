@@ -1,9 +1,14 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2080,
-  "funkspruch": "Neuer Ausguck: Du siehst durch die Augen deiner Roboter. Bei Upgrades stehen jetzt echte Werte mit Grundwert. Bitte mal anschauen!",
+  "schrott": 2100,
+  "funkspruch": "Der fehlende Schachkönig ist jetzt für 100 Dollar zu haben. Dazu neu: der Ausguck durch Roboteraugen. Bitte mal anschauen!",
   "aufgaben": [
+    {
+      "titel": "Schachkönig kaufen",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:39:21Z"
+    },
     {
       "titel": "Roboter-Kamera",
       "status": "fertig",
@@ -96,11 +101,6 @@
     },
     {
       "titel": "Fenster aufgeräumt",
-      "status": "fertig",
-      "zeit": "2026-12-31T14:02:07Z"
-    },
-    {
-      "titel": "Abbau-Modus mit Q",
       "status": "fertig",
       "zeit": "2026-12-31T14:02:07Z"
     }
