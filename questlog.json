@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1860,
-  "funkspruch": "Testspieler schaffen Ring 1 in rund 7 Stunden, genau im Ziel. Jetzt laufen sechs neue Durchgänge, um zu sehen, was das Tempo ausmacht.",
+  "schrott": 1960,
+  "funkspruch": "Docking Bay ist neu, Schrott weicht den Schiffen aus, Blackboxen blinken. Als Nächstes: eine neue Windows-Fassung zum Testen.",
   "aufgaben": [
     {
       "titel": "Auf Windows testen",
@@ -13,21 +13,6 @@
       "titel": "Trailer neu filmen",
       "status": "offen",
       "zeit": "2026-12-30T20:48:06Z"
-    },
-    {
-      "titel": "Schönere Ballen",
-      "status": "fertig",
-      "zeit": "2026-12-30T20:38:02Z"
-    },
-    {
-      "titel": "Upgrades stärker, Laser 10 $",
-      "status": "fertig",
-      "zeit": "2026-12-30T23:02:54Z"
-    },
-    {
-      "titel": "Greifen im Rhythmus",
-      "status": "fertig",
-      "zeit": "2026-12-30T23:45:07Z"
     },
     {
       "titel": "Menü & Einstellungen testen",
@@ -66,8 +51,8 @@
     },
     {
       "titel": "Preise und Tempo anpassen",
-      "status": "arbeit",
-      "zeit": "2026-12-31T09:30:27Z"
+      "status": "fertig",
+      "zeit": "2026-12-31T14:02:07Z"
     },
     {
       "titel": "TikTok Clip 5 ansehen",
@@ -80,19 +65,9 @@
       "zeit": "2026-12-31T11:20:10Z"
     },
     {
-      "titel": "Spieltester: Fabrik",
-      "status": "fertig",
-      "zeit": "2026-12-31T01:03:39Z"
-    },
-    {
       "titel": "Schwierigkeit und Ironman",
       "status": "fertig",
       "zeit": "2026-12-31T10:26:46Z"
-    },
-    {
-      "titel": "Steam: Trailer und Bilder",
-      "status": "fertig",
-      "zeit": "2026-12-30T15:13:46Z"
     },
     {
       "titel": "TikTok Clip 8 ansehen",
@@ -103,6 +78,31 @@
       "titel": "Spieltester: ganzer Ring 1",
       "status": "fertig",
       "zeit": "2026-12-31T08:00:14Z"
+    },
+    {
+      "titel": "Docking Bay neu",
+      "status": "fertig",
+      "zeit": "2026-12-31T14:02:07Z"
+    },
+    {
+      "titel": "Blackboxen blinken",
+      "status": "fertig",
+      "zeit": "2026-12-31T14:02:07Z"
+    },
+    {
+      "titel": "Fenster aufgeräumt",
+      "status": "fertig",
+      "zeit": "2026-12-31T14:02:07Z"
+    },
+    {
+      "titel": "Abbau-Modus mit Q",
+      "status": "fertig",
+      "zeit": "2026-12-31T14:02:07Z"
+    },
+    {
+      "titel": "Neue Windows-Fassung",
+      "status": "arbeit",
+      "zeit": "2026-12-31T14:02:07Z"
     }
   ]
 }
