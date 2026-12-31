@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
-  "ring": "Ring 1 rund",
-  "schrott": 2520,
-  "funkspruch": "Menüs aufgeräumt, neue Tafel der alten Crew, die KI redet weniger, Strahlungszone nur für Roboter. Als Nächstes spielt Niklas alles an.",
+  "ring": "Der Ring",
+  "schrott": 2560,
+  "funkspruch": "Roboter-Karte ruhiger, Hologramm größer, und ein Zählwerk zeigt, wie viel vom Ring schon sauber ist. Als Nächstes spielt Niklas alles an.",
   "aufgaben": [
     {
       "titel": "Auf Windows testen",
@@ -60,16 +60,6 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "Yard am Dock mit Schredder",
-      "status": "fertig",
-      "zeit": "2026-12-31T19:41:47Z"
-    },
-    {
-      "titel": "Viele Roboter, Andockstation",
-      "status": "fertig",
-      "zeit": "2026-12-31T19:41:47Z"
-    },
-    {
       "titel": "Zwei Computer im Deck",
       "status": "fertig",
       "zeit": "2026-12-31T19:41:47Z"
@@ -103,6 +93,16 @@
       "titel": "Menüs übersichtlicher",
       "status": "fertig",
       "zeit": "2026-12-31T21:26:21Z"
+    },
+    {
+      "titel": "Karte und Hologramm",
+      "status": "fertig",
+      "zeit": "2026-12-31T22:32:48Z"
+    },
+    {
+      "titel": "Zählwerk in der Halle",
+      "status": "fertig",
+      "zeit": "2026-12-31T22:32:48Z"
     }
   ]
 }
