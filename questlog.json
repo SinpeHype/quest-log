@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2160,
-  "funkspruch": "Die beiden Pressen heißen jetzt Home press und Factory press, damit sie keiner mehr verwechselt. Unloader und Schachkönig warten auf dich!",
+  "schrott": 2220,
+  "funkspruch": "Eigener Himmel um Station und Kapsel: Man sieht jetzt früh, was man schafft. Observatorium neu. Als Nächstes: Tempo am Anfang prüfen.",
   "aufgaben": [
     {
       "titel": "Zwei Pressen, zwei Namen",
@@ -33,21 +33,6 @@
       "titel": "Grundwerte bei Upgrades",
       "status": "fertig",
       "zeit": "2026-12-31T16:34:35Z"
-    },
-    {
-      "titel": "Station auf der Karte",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:15:53Z"
-    },
-    {
-      "titel": "Schleuse repariert",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:15:53Z"
-    },
-    {
-      "titel": "Scout & Van überarbeiten",
-      "status": "fertig",
-      "zeit": "2026-12-31T15:56:22Z"
     },
     {
       "titel": "Auf Windows testen",
@@ -103,6 +88,21 @@
       "titel": "TikTok Clip 8 ansehen",
       "status": "du",
       "zeit": "2026-12-30T16:22:33Z"
+    },
+    {
+      "titel": "Observatorium neu",
+      "status": "fertig",
+      "zeit": "2026-12-31T17:15:56Z"
+    },
+    {
+      "titel": "Home sky am Anfang",
+      "status": "fertig",
+      "zeit": "2026-12-31T17:15:56Z"
+    },
+    {
+      "titel": "Sechseck-Ränder von selbst",
+      "status": "fertig",
+      "zeit": "2026-12-31T17:15:56Z"
     }
   ]
 }
