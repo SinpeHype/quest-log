@@ -5,6 +5,11 @@
   "funkspruch": "Neue Windows-Fassung ist fertig: Docking Bay, Scout, Blackboxen und Fabrik überarbeitet. Jetzt bist du dran: bitte anspielen!",
   "aufgaben": [
     {
+      "titel": "Scout & Van überarbeiten",
+      "status": "arbeit",
+      "zeit": "2026-12-31T15:32:06Z"
+    },
+    {
       "titel": "Auf Windows testen",
       "status": "du",
       "zeit": "2026-12-31T14:23:42Z"
@@ -98,11 +103,6 @@
       "titel": "Abbau-Modus mit Q",
       "status": "fertig",
       "zeit": "2026-12-31T14:02:07Z"
-    },
-    {
-      "titel": "Neue Windows-Fassung",
-      "status": "fertig",
-      "zeit": "2026-12-31T14:23:42Z"
     }
   ]
 }
