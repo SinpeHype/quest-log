@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1800,
-  "funkspruch": "Der Testspieler schafft die Fabrik. Heute Nacht spielt er in einer Spielkopie den ganzen Ring 1, danach gibt es Vorschläge für die Preise.",
+  "schrott": 1820,
+  "funkspruch": "Der Testspieler hat Ring 1 ganz geschafft: mit neuen Preisen in knapp 8 statt 10 Stunden. Als Nächstes wählt Niklas aus, was davon ins Spiel kommt.",
   "aufgaben": [
     {
       "titel": "Jetpack füllt sich auf",
@@ -66,8 +66,8 @@
     },
     {
       "titel": "Preise und Tempo anpassen",
-      "status": "offen",
-      "zeit": "2026-12-28T12:52:28Z"
+      "status": "du",
+      "zeit": "2026-12-31T08:00:14Z"
     },
     {
       "titel": "TikTok Clip 5 ansehen",
@@ -86,8 +86,8 @@
     },
     {
       "titel": "Schwierigkeit und Ironman",
-      "status": "offen",
-      "zeit": "2026-12-30T22:22:27Z"
+      "status": "du",
+      "zeit": "2026-12-31T08:00:14Z"
     },
     {
       "titel": "Steam: Trailer und Bilder",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Spieltester: ganzer Ring 1",
-      "status": "arbeit",
-      "zeit": "2026-12-31T01:03:39Z"
+      "status": "fertig",
+      "zeit": "2026-12-31T08:00:14Z"
     }
   ]
 }
