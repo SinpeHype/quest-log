@@ -1,9 +1,19 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2040,
-  "funkspruch": "Die Station ist jetzt groß auf der Karte zu sehen, die Spinne putzt direkt daneben. Die Schleuse überspringt nichts mehr. Bitte mal anschauen!",
+  "schrott": 2080,
+  "funkspruch": "Neuer Ausguck: Du siehst durch die Augen deiner Roboter. Bei Upgrades stehen jetzt echte Werte mit Grundwert. Bitte mal anschauen!",
   "aufgaben": [
+    {
+      "titel": "Roboter-Kamera",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:34:35Z"
+    },
+    {
+      "titel": "Grundwerte bei Upgrades",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:34:35Z"
+    },
     {
       "titel": "Station auf der Karte",
       "status": "fertig",
@@ -75,19 +85,9 @@
       "zeit": "2026-12-28T20:34:23Z"
     },
     {
-      "titel": "Schwierigkeit und Ironman",
-      "status": "fertig",
-      "zeit": "2026-12-31T10:26:46Z"
-    },
-    {
       "titel": "TikTok Clip 8 ansehen",
       "status": "du",
       "zeit": "2026-12-30T16:22:33Z"
-    },
-    {
-      "titel": "Docking Bay neu",
-      "status": "fertig",
-      "zeit": "2026-12-31T14:02:07Z"
     },
     {
       "titel": "Blackboxen blinken",
