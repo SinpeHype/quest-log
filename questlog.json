@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2440,
-  "funkspruch": "Die Schiffs-KI erklärt jetzt, wofür Wracks gut sind. Für den roten Faden nach dem Tutorial gibt es einen Vorschlag, Niklas entscheidet.",
+  "schrott": 2500,
+  "funkspruch": "Neue Tafel mit Zetteln der alten Crew, die KI redet weniger, und eine Strahlungszone nur für Roboter. Als Nächstes: übersichtlichere Menüs.",
   "aufgaben": [
     {
       "titel": "Auf Windows testen",
@@ -60,21 +60,6 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "Teile immer greifbar",
-      "status": "fertig",
-      "zeit": "2026-12-31T17:44:55Z"
-    },
-    {
-      "titel": "Erdlicht und dünner Ring",
-      "status": "fertig",
-      "zeit": "2026-12-31T17:58:08Z"
-    },
-    {
-      "titel": "Scanner und Schnipsel",
-      "status": "fertig",
-      "zeit": "2026-12-31T18:32:44Z"
-    },
-    {
       "titel": "Yard am Dock mit Schredder",
       "status": "fertig",
       "zeit": "2026-12-31T19:41:47Z"
@@ -100,9 +85,24 @@
       "zeit": "2026-12-31T19:46:18Z"
     },
     {
-      "titel": "Roter Faden nach Tutorial",
-      "status": "du",
-      "zeit": "2026-12-31T19:46:18Z"
+      "titel": "Tafel der alten Crew",
+      "status": "fertig",
+      "zeit": "2026-12-31T21:23:19Z"
+    },
+    {
+      "titel": "KI redet weniger",
+      "status": "fertig",
+      "zeit": "2026-12-31T21:23:19Z"
+    },
+    {
+      "titel": "Zone nur für Roboter",
+      "status": "fertig",
+      "zeit": "2026-12-31T21:23:19Z"
+    },
+    {
+      "titel": "Menüs übersichtlicher",
+      "status": "arbeit",
+      "zeit": "2026-12-31T21:23:19Z"
     }
   ]
 }
