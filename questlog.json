@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1960,
-  "funkspruch": "Docking Bay ist neu, Schrott weicht den Schiffen aus, Blackboxen blinken. Als Nächstes: eine neue Windows-Fassung zum Testen.",
+  "schrott": 1980,
+  "funkspruch": "Neue Windows-Fassung ist fertig: Docking Bay, Scout, Blackboxen und Fabrik überarbeitet. Jetzt bist du dran: bitte anspielen!",
   "aufgaben": [
     {
       "titel": "Auf Windows testen",
       "status": "du",
-      "zeit": "2026-12-31T11:20:10Z"
+      "zeit": "2026-12-31T14:23:42Z"
     },
     {
       "titel": "Trailer neu filmen",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Neue Windows-Fassung",
-      "status": "arbeit",
-      "zeit": "2026-12-31T14:02:07Z"
+      "status": "fertig",
+      "zeit": "2026-12-31T14:23:42Z"
     }
   ]
 }
