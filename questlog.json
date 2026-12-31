@@ -1,9 +1,19 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2560,
-  "funkspruch": "Roboter-Karte ruhiger, Hologramm größer, und ein Zählwerk zeigt, wie viel vom Ring schon sauber ist. Als Nächstes spielt Niklas alles an.",
+  "schrott": 2580,
+  "funkspruch": "Karte und Hologramm zeigen jetzt echte kleine Roboter statt Punkte. Für den Trailer gibt es Bilder einer riesigen Fabrik, Niklas schaut sie an.",
   "aufgaben": [
+    {
+      "titel": "Roboter-Zeichen auf Karte",
+      "status": "fertig",
+      "zeit": "2026-12-31T23:15:42Z"
+    },
+    {
+      "titel": "Trailer neu: Bilder ansehen",
+      "status": "du",
+      "zeit": "2026-12-31T23:15:42Z"
+    },
     {
       "titel": "Auf Windows testen",
       "status": "du",
@@ -58,16 +68,6 @@
       "titel": "TikTok Neujahr ansehen",
       "status": "du",
       "zeit": "2026-12-31T17:25:24Z"
-    },
-    {
-      "titel": "Zwei Computer im Deck",
-      "status": "fertig",
-      "zeit": "2026-12-31T19:41:47Z"
-    },
-    {
-      "titel": "Cracker räumt selbst auf",
-      "status": "fertig",
-      "zeit": "2026-12-31T19:41:47Z"
     },
     {
       "titel": "Hinweis zu den Wracks",
