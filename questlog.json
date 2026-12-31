@@ -1,18 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2300,
-  "funkspruch": "Observatorium baut sich sauber zusammen, der Stuhl steht richtig. Teile neben dir lassen sich jetzt immer greifen. Als Nächstes: neue Windows-Version.",
+  "schrott": 2320,
+  "funkspruch": "Das Erdlicht steigt am Anfang schneller, der Ring an der Station ist halb so dick. Als Nächstes: Niklas testet, ob es voll genug aussieht.",
   "aufgaben": [
     {
       "titel": "Zwei Pressen, zwei Namen",
       "status": "fertig",
       "zeit": "2026-12-31T16:52:08Z"
-    },
-    {
-      "titel": "Unloader mit Rucksack",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:44:32Z"
     },
     {
       "titel": "Schachkönig gedruckt",
@@ -103,6 +98,11 @@
       "titel": "Teile immer greifbar",
       "status": "fertig",
       "zeit": "2026-12-31T17:44:55Z"
+    },
+    {
+      "titel": "Erdlicht und dünner Ring",
+      "status": "fertig",
+      "zeit": "2026-12-31T17:58:08Z"
     }
   ]
 }
