@@ -1,14 +1,9 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2340,
-  "funkspruch": "Der Scanner findet nur noch eine Blackbox alle 10 Minuten, falsche Schnipsel nahe der Station sind weg. Als Nächstes: Niklas spielt es an.",
+  "schrott": 2420,
+  "funkspruch": "Der Cracker hat jetzt kleine Hände, Kuriere docken richtig an und der Schrottplatz hängt am Dock. Als Nächstes: Niklas spielt alles Neue an.",
   "aufgaben": [
-    {
-      "titel": "Zwei Pressen, zwei Namen",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:52:08Z"
-    },
     {
       "titel": "Auf Windows testen",
       "status": "du",
@@ -65,21 +60,6 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "Observatorium neu",
-      "status": "fertig",
-      "zeit": "2026-12-31T17:15:56Z"
-    },
-    {
-      "titel": "Home sky am Anfang",
-      "status": "fertig",
-      "zeit": "2026-12-31T17:15:56Z"
-    },
-    {
-      "titel": "Sechseck-Ränder von selbst",
-      "status": "fertig",
-      "zeit": "2026-12-31T17:15:56Z"
-    },
-    {
       "titel": "Observatorium: Aufbau, Stuhl",
       "status": "fertig",
       "zeit": "2026-12-31T17:44:55Z"
@@ -103,6 +83,26 @@
       "titel": "Scanner und Schnipsel",
       "status": "fertig",
       "zeit": "2026-12-31T18:32:44Z"
+    },
+    {
+      "titel": "Yard am Dock mit Schredder",
+      "status": "fertig",
+      "zeit": "2026-12-31T19:41:47Z"
+    },
+    {
+      "titel": "Viele Roboter, Andockstation",
+      "status": "fertig",
+      "zeit": "2026-12-31T19:41:47Z"
+    },
+    {
+      "titel": "Zwei Computer im Deck",
+      "status": "fertig",
+      "zeit": "2026-12-31T19:41:47Z"
+    },
+    {
+      "titel": "Cracker räumt selbst auf",
+      "status": "fertig",
+      "zeit": "2026-12-31T19:41:47Z"
     }
   ]
 }
