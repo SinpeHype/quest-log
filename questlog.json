@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1980,
-  "funkspruch": "Neue Windows-Fassung ist fertig: Docking Bay, Scout, Blackboxen und Fabrik überarbeitet. Jetzt bist du dran: bitte anspielen!",
+  "schrott": 2000,
+  "funkspruch": "Der Van schluckt Schrott mit der Nase und lädt ihn durch eine Luke direkt in die Fabrik. Der Scout hat ein neues Radar. Bitte beides mal fliegen!",
   "aufgaben": [
     {
       "titel": "Scout & Van überarbeiten",
-      "status": "arbeit",
-      "zeit": "2026-12-31T15:32:06Z"
+      "status": "fertig",
+      "zeit": "2026-12-31T15:56:22Z"
     },
     {
       "titel": "Auf Windows testen",
