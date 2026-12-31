@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2500,
-  "funkspruch": "Neue Tafel mit Zetteln der alten Crew, die KI redet weniger, und eine Strahlungszone nur für Roboter. Als Nächstes: übersichtlichere Menüs.",
+  "schrott": 2520,
+  "funkspruch": "Menüs aufgeräumt, neue Tafel der alten Crew, die KI redet weniger, Strahlungszone nur für Roboter. Als Nächstes spielt Niklas alles an.",
   "aufgaben": [
     {
       "titel": "Auf Windows testen",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Menüs übersichtlicher",
-      "status": "arbeit",
-      "zeit": "2026-12-31T21:23:19Z"
+      "status": "fertig",
+      "zeit": "2026-12-31T21:26:21Z"
     }
   ]
 }
