@@ -1,9 +1,14 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2140,
-  "funkspruch": "Der Unloader nimmt jetzt auch deinen Rucksack. Und der gekaufte Schachkönig kommt frisch aus dem Drucker, mit oranger Krone.",
+  "schrott": 2160,
+  "funkspruch": "Die beiden Pressen heißen jetzt Home press und Factory press, damit sie keiner mehr verwechselt. Unloader und Schachkönig warten auf dich!",
   "aufgaben": [
+    {
+      "titel": "Zwei Pressen, zwei Namen",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:52:08Z"
+    },
     {
       "titel": "Unloader mit Rucksack",
       "status": "fertig",
@@ -88,11 +93,6 @@
       "titel": "Gamepad ausprobieren",
       "status": "du",
       "zeit": "2026-12-28T12:52:28Z"
-    },
-    {
-      "titel": "Preise und Tempo anpassen",
-      "status": "fertig",
-      "zeit": "2026-12-31T14:02:07Z"
     },
     {
       "titel": "TikTok Clip 5 ansehen",
