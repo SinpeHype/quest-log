@@ -1,9 +1,19 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2100,
-  "funkspruch": "Der fehlende Schachkönig ist jetzt für 100 Dollar zu haben. Dazu neu: der Ausguck durch Roboteraugen. Bitte mal anschauen!",
+  "schrott": 2140,
+  "funkspruch": "Der Unloader nimmt jetzt auch deinen Rucksack. Und der gekaufte Schachkönig kommt frisch aus dem Drucker, mit oranger Krone.",
   "aufgaben": [
+    {
+      "titel": "Unloader mit Rucksack",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:44:32Z"
+    },
+    {
+      "titel": "Schachkönig gedruckt",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:44:32Z"
+    },
     {
       "titel": "Schachkönig kaufen",
       "status": "fertig",
@@ -93,16 +103,6 @@
       "titel": "TikTok Clip 8 ansehen",
       "status": "du",
       "zeit": "2026-12-30T16:22:33Z"
-    },
-    {
-      "titel": "Blackboxen blinken",
-      "status": "fertig",
-      "zeit": "2026-12-31T14:02:07Z"
-    },
-    {
-      "titel": "Fenster aufgeräumt",
-      "status": "fertig",
-      "zeit": "2026-12-31T14:02:07Z"
     }
   ]
 }
