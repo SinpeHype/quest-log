@@ -1,9 +1,19 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2000,
-  "funkspruch": "Der Van schluckt Schrott mit der Nase und lädt ihn durch eine Luke direkt in die Fabrik. Der Scout hat ein neues Radar. Bitte beides mal fliegen!",
+  "schrott": 2040,
+  "funkspruch": "Die Station ist jetzt groß auf der Karte zu sehen, die Spinne putzt direkt daneben. Die Schleuse überspringt nichts mehr. Bitte mal anschauen!",
   "aufgaben": [
+    {
+      "titel": "Station auf der Karte",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:15:53Z"
+    },
+    {
+      "titel": "Schleuse repariert",
+      "status": "fertig",
+      "zeit": "2026-12-31T16:15:53Z"
+    },
     {
       "titel": "Scout & Van überarbeiten",
       "status": "fertig",
@@ -65,11 +75,6 @@
       "zeit": "2026-12-28T20:34:23Z"
     },
     {
-      "titel": "Dunkelblaue Räume",
-      "status": "fertig",
-      "zeit": "2026-12-31T11:20:10Z"
-    },
-    {
       "titel": "Schwierigkeit und Ironman",
       "status": "fertig",
       "zeit": "2026-12-31T10:26:46Z"
@@ -78,11 +83,6 @@
       "titel": "TikTok Clip 8 ansehen",
       "status": "du",
       "zeit": "2026-12-30T16:22:33Z"
-    },
-    {
-      "titel": "Spieltester: ganzer Ring 1",
-      "status": "fertig",
-      "zeit": "2026-12-31T08:00:14Z"
     },
     {
       "titel": "Docking Bay neu",
