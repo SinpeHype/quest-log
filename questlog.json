@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2240,
-  "funkspruch": "TikTok zu Neujahr ist gedreht: Der Schrott wird zum Feuerwerk. Bitte ansehen und heute posten. Danach geht es am Spiel weiter.",
+  "schrott": 2300,
+  "funkspruch": "Observatorium baut sich sauber zusammen, der Stuhl steht richtig. Teile neben dir lassen sich jetzt immer greifen. Als Nächstes: neue Windows-Version.",
   "aufgaben": [
     {
       "titel": "Zwei Pressen, zwei Namen",
@@ -18,21 +18,6 @@
       "titel": "Schachkönig gedruckt",
       "status": "fertig",
       "zeit": "2026-12-31T16:44:32Z"
-    },
-    {
-      "titel": "Schachkönig kaufen",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:39:21Z"
-    },
-    {
-      "titel": "Roboter-Kamera",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:34:35Z"
-    },
-    {
-      "titel": "Grundwerte bei Upgrades",
-      "status": "fertig",
-      "zeit": "2026-12-31T16:34:35Z"
     },
     {
       "titel": "Auf Windows testen",
@@ -103,6 +88,21 @@
       "titel": "Sechseck-Ränder von selbst",
       "status": "fertig",
       "zeit": "2026-12-31T17:15:56Z"
+    },
+    {
+      "titel": "Observatorium: Aufbau, Stuhl",
+      "status": "fertig",
+      "zeit": "2026-12-31T17:44:55Z"
+    },
+    {
+      "titel": "Eis an kurzer Röhre",
+      "status": "fertig",
+      "zeit": "2026-12-31T17:44:55Z"
+    },
+    {
+      "titel": "Teile immer greifbar",
+      "status": "fertig",
+      "zeit": "2026-12-31T17:44:55Z"
     }
   ]
 }
