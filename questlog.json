@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1820,
-  "funkspruch": "Der Testspieler hat Ring 1 ganz geschafft: mit neuen Preisen in knapp 8 statt 10 Stunden. Als Nächstes wählt Niklas aus, was davon ins Spiel kommt.",
+  "schrott": 1840,
+  "funkspruch": "Das ganze Spiel ist jetzt dunkelblau, erste Version. Alle Fenster sind wieder gut lesbar. Niklas schaut es sich an, der Testspieler prüft das Tempo.",
   "aufgaben": [
     {
       "titel": "Jetpack füllt sich auf",
@@ -40,9 +40,9 @@
       "zeit": "2026-12-30T17:01:21Z"
     },
     {
-      "titel": "Steam: Bewegtbilder",
-      "status": "fertig",
-      "zeit": "2026-12-30T16:52:26Z"
+      "titel": "Dunkelblau ansehen",
+      "status": "du",
+      "zeit": "2026-12-31T10:26:46Z"
     },
     {
       "titel": "Entfalter & Co. anspielen",
@@ -86,8 +86,8 @@
     },
     {
       "titel": "Schwierigkeit und Ironman",
-      "status": "arbeit",
-      "zeit": "2026-12-31T09:30:27Z"
+      "status": "fertig",
+      "zeit": "2026-12-31T10:26:46Z"
     },
     {
       "titel": "Steam: Trailer und Bilder",
