@@ -1,14 +1,9 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 1780,
-  "funkspruch": "Greifen hat jetzt einen Rhythmus: Taste halten, schneller werden, jedes Teil spielt einen Ton. Der Magnet ist auch stärker. Bitte einmal anhören.",
+  "schrott": 1800,
+  "funkspruch": "Der Testspieler schafft die Fabrik. Heute Nacht spielt er in einer Spielkopie den ganzen Ring 1, danach gibt es Vorschläge für die Preise.",
   "aufgaben": [
-    {
-      "titel": "Spieltester bis zur Station",
-      "status": "fertig",
-      "zeit": "2026-12-30T21:59:56Z"
-    },
     {
       "titel": "Jetpack füllt sich auf",
       "status": "fertig",
@@ -86,8 +81,8 @@
     },
     {
       "titel": "Spieltester: Fabrik",
-      "status": "arbeit",
-      "zeit": "2026-12-30T23:51:13Z"
+      "status": "fertig",
+      "zeit": "2026-12-31T01:03:39Z"
     },
     {
       "titel": "Schwierigkeit und Ironman",
@@ -103,6 +98,11 @@
       "titel": "TikTok Clip 8 ansehen",
       "status": "du",
       "zeit": "2026-12-30T16:22:33Z"
+    },
+    {
+      "titel": "Spieltester: ganzer Ring 1",
+      "status": "arbeit",
+      "zeit": "2026-12-31T01:03:39Z"
     }
   ]
 }
