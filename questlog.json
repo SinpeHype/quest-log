@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Ring 1 rund",
-  "schrott": 2220,
-  "funkspruch": "Eigener Himmel um Station und Kapsel: Man sieht jetzt früh, was man schafft. Observatorium neu. Als Nächstes: Tempo am Anfang prüfen.",
+  "schrott": 2240,
+  "funkspruch": "TikTok zu Neujahr ist gedreht: Der Schrott wird zum Feuerwerk. Bitte ansehen und heute posten. Danach geht es am Spiel weiter.",
   "aufgaben": [
     {
       "titel": "Zwei Pressen, zwei Namen",
@@ -85,9 +85,9 @@
       "zeit": "2026-12-28T20:34:23Z"
     },
     {
-      "titel": "TikTok Clip 8 ansehen",
+      "titel": "TikTok Neujahr ansehen",
       "status": "du",
-      "zeit": "2026-12-30T16:22:33Z"
+      "zeit": "2026-12-31T17:25:24Z"
     },
     {
       "titel": "Observatorium neu",
