@@ -1,14 +1,9 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2860,
-  "funkspruch": "Die Rakete brennt beim Laden jetzt durch. Die Zettel der alten Crew geben Geld und Data. Als Nächstes: neue Vorschläge.",
+  "schrott": 2880,
+  "funkspruch": "Der Van zeigt beim ersten Flug seine Nase, und mit Alt schaut man sich um. Als Nächstes: weitere Vorschläge.",
   "aufgaben": [
-    {
-      "titel": "Parkregal der Kuriere",
-      "status": "fertig",
-      "zeit": "2027-01-01T17:09:25Z"
-    },
     {
       "titel": "Spinne als erster Roboter",
       "status": "fertig",
@@ -103,6 +98,11 @@
       "titel": "Zettel geben Belohnung",
       "status": "fertig",
       "zeit": "2027-01-01T20:18:16Z"
+    },
+    {
+      "titel": "Van zeigt seine Nase",
+      "status": "fertig",
+      "zeit": "2027-01-01T20:24:59Z"
     }
   ]
 }
