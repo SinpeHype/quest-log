@@ -1,13 +1,13 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2580,
-  "funkspruch": "Nacht geschafft: 40 Änderungen in der Kopie, Testlauf 6:17 Stunden ohne Fehler. Jetzt wählt Niklas aus, was ins Spiel kommt.",
+  "schrott": 2600,
+  "funkspruch": "37 Änderungen aus der Nacht sind im Spiel, drei hat Niklas abgelehnt. Ironman ist jetzt streng: Weglaufen hilft nicht mehr.",
   "aufgaben": [
     {
-      "titel": "Nachtarbeit: auswählen",
-      "status": "du",
-      "zeit": "2027-01-01T08:42:04Z"
+      "titel": "Nachtarbeit ins Spiel",
+      "status": "fertig",
+      "zeit": "2027-01-01T10:43:56Z"
     },
     {
       "titel": "Roboter-Zeichen auf Karte",
