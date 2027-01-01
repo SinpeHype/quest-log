@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
   "schrott": 2620,
-  "funkspruch": "Folge 1 der neuen TikTok-Serie mit Stimme ist geschnitten, der Plan für 30 Tage steht. Jetzt schaut Niklas sie an.",
+  "funkspruch": "TikTok Folge 1 zeigt jetzt nur noch die ersten Roboter. Dazu gibt es zwei neue Profilbilder. Niklas schaut beides an und wählt.",
   "aufgaben": [
     {
       "titel": "Nachtarbeit ins Spiel",
@@ -82,7 +82,7 @@
     {
       "titel": "TikTok Folge 1 ansehen",
       "status": "du",
-      "zeit": "2027-01-01T11:23:30Z"
+      "zeit": "2027-01-01T11:38:31Z"
     },
     {
       "titel": "Zone nur für Roboter",
