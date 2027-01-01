@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2800,
-  "funkspruch": "Neue Windows-Version liegt bereit. Ein Fragezeichen in Drucker und Baumenü öffnet jetzt die passende Seite im Handbuch.",
+  "schrott": 2820,
+  "funkspruch": "Jede Maschine erklärt jetzt, wofür man sie braucht. Das Fragezeichen gibt es in allen Fenstern, die Windows-Version ist neu.",
   "aufgaben": [
     {
       "titel": "Parkregal der Kuriere",
@@ -102,7 +102,7 @@
     {
       "titel": "Neue Windows-Version",
       "status": "fertig",
-      "zeit": "2027-01-01T19:47:50Z"
+      "zeit": "2027-01-01T20:01:45Z"
     }
   ]
 }
