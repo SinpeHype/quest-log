@@ -1,9 +1,24 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2660,
-  "funkspruch": "Neun neue Punkte sind im echten Spiel und geprüft: grüne Erde, Lampen auf dem Dach, Lichtspuren und mehr. Als Nächstes wird gespielt.",
+  "schrott": 2720,
+  "funkspruch": "Roboter sind klüger, die Spinne ist jetzt der erste. Die Forschung hat wieder bunte Kabel. Als Nächstes wird gespielt.",
   "aufgaben": [
+    {
+      "titel": "Klügere Roboter",
+      "status": "fertig",
+      "zeit": "2027-01-01T17:09:25Z"
+    },
+    {
+      "titel": "Parkregal der Kuriere",
+      "status": "fertig",
+      "zeit": "2027-01-01T17:09:25Z"
+    },
+    {
+      "titel": "Spinne als erster Roboter",
+      "status": "fertig",
+      "zeit": "2027-01-01T17:09:25Z"
+    },
     {
       "titel": "Eigenregie-Schicht",
       "status": "fertig",
@@ -75,24 +90,9 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "Tafel der alten Crew",
-      "status": "fertig",
-      "zeit": "2026-12-31T21:23:19Z"
-    },
-    {
       "titel": "TikTok Folge 1 ansehen",
       "status": "fertig",
       "zeit": "2027-01-01T12:17:27Z"
-    },
-    {
-      "titel": "Zone nur für Roboter",
-      "status": "fertig",
-      "zeit": "2026-12-31T21:23:19Z"
-    },
-    {
-      "titel": "Menüs übersichtlicher",
-      "status": "fertig",
-      "zeit": "2026-12-31T21:26:21Z"
     },
     {
       "titel": "Karte und Hologramm",
