@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2600,
-  "funkspruch": "37 Änderungen aus der Nacht sind im Spiel, drei hat Niklas abgelehnt. Ironman ist jetzt streng: Weglaufen hilft nicht mehr.",
+  "schrott": 2620,
+  "funkspruch": "Folge 1 der neuen TikTok-Serie mit Stimme ist geschnitten, der Plan für 30 Tage steht. Jetzt schaut Niklas sie an.",
   "aufgaben": [
     {
       "titel": "Nachtarbeit ins Spiel",
@@ -80,9 +80,9 @@
       "zeit": "2026-12-31T21:23:19Z"
     },
     {
-      "titel": "TikTok-Text aussuchen",
+      "titel": "TikTok Folge 1 ansehen",
       "status": "du",
-      "zeit": "2027-01-01T11:09:44Z"
+      "zeit": "2027-01-01T11:23:30Z"
     },
     {
       "titel": "Zone nur für Roboter",
