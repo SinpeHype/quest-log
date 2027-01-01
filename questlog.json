@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2620,
-  "funkspruch": "Das neue TikTok-Profilbild steht: die winkende Spinne. Als Nächstes schaut Niklas Folge 1 an.",
+  "schrott": 2640,
+  "funkspruch": "TikTok Folge 1 ist eingeplant: Sie erklärt das Spiel, mit Stimme. Ab jetzt täglich um 18 Uhr. Als Nächstes kommt Folge 2.",
   "aufgaben": [
     {
       "titel": "Nachtarbeit ins Spiel",
@@ -81,8 +81,8 @@
     },
     {
       "titel": "TikTok Folge 1 ansehen",
-      "status": "du",
-      "zeit": "2027-01-01T11:38:31Z"
+      "status": "fertig",
+      "zeit": "2027-01-01T12:17:27Z"
     },
     {
       "titel": "Zone nur für Roboter",
