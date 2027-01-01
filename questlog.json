@@ -20,11 +20,6 @@
       "zeit": "2027-01-01T16:21:20Z"
     },
     {
-      "titel": "Nachtarbeit ins Spiel",
-      "status": "fertig",
-      "zeit": "2027-01-01T10:43:56Z"
-    },
-    {
       "titel": "Neuen Trailer ansehen",
       "status": "du",
       "zeit": "2027-01-01T00:24:01Z"
@@ -103,6 +98,11 @@
       "titel": "Handbook mit Kategorien",
       "status": "fertig",
       "zeit": "2027-01-01T19:27:57Z"
+    },
+    {
+      "titel": "Neue Windows-Version",
+      "status": "arbeit",
+      "zeit": "2027-01-01T19:45:11Z"
     }
   ]
 }
