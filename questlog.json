@@ -2,12 +2,12 @@
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
   "schrott": 2660,
-  "funkspruch": "Schicht fertig: 20 Fehler sind behoben, zehn neue Ideen warten auf deine Wahl. Der Testlauf war nach 5:56 Stunden durch. Als Nächstes wählst du aus.",
+  "funkspruch": "Niklas hat gewählt: Neun neue Punkte ziehen ins echte Spiel. Gerade wird dort alles noch einmal geprüft.",
   "aufgaben": [
     {
       "titel": "Eigenregie-Schicht",
-      "status": "du",
-      "zeit": "2027-01-01T15:54:08Z"
+      "status": "arbeit",
+      "zeit": "2027-01-01T16:05:33Z"
     },
     {
       "titel": "Nachtarbeit ins Spiel",
