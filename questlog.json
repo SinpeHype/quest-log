@@ -2,17 +2,17 @@
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
   "schrott": 2640,
-  "funkspruch": "TikTok Folge 1 ist eingeplant: Sie erklärt das Spiel, mit Stimme. Ab jetzt täglich um 18 Uhr. Als Nächstes kommt Folge 2.",
+  "funkspruch": "Claude arbeitet bis 18 Uhr allein am Spiel: Fehler suchen, Leerlauf füllen, Neues ausprobieren. Danach gibt es eine Seite zum Auswählen.",
   "aufgaben": [
+    {
+      "titel": "Eigenregie-Schicht",
+      "status": "arbeit",
+      "zeit": "2027-01-01T12:41:36Z"
+    },
     {
       "titel": "Nachtarbeit ins Spiel",
       "status": "fertig",
       "zeit": "2027-01-01T10:43:56Z"
-    },
-    {
-      "titel": "Roboter-Zeichen auf Karte",
-      "status": "fertig",
-      "zeit": "2026-12-31T23:15:42Z"
     },
     {
       "titel": "Neuen Trailer ansehen",
