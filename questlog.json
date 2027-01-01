@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
   "schrott": 2580,
-  "funkspruch": "Karte und Hologramm zeigen jetzt echte kleine Roboter statt Punkte. Für den Trailer gibt es Bilder einer riesigen Fabrik, Niklas schaut sie an.",
+  "funkspruch": "Neuer Trailer ist fertig: riesige Fabrik, Werft und Hologramm. Auf der Karte fliegen jetzt kleine Roboter-Modelle. Niklas schaut ihn sich an.",
   "aufgaben": [
     {
       "titel": "Roboter-Zeichen auf Karte",
@@ -10,9 +10,9 @@
       "zeit": "2026-12-31T23:15:42Z"
     },
     {
-      "titel": "Trailer neu: Bilder ansehen",
+      "titel": "Neuen Trailer ansehen",
       "status": "du",
-      "zeit": "2026-12-31T23:15:42Z"
+      "zeit": "2027-01-01T00:24:01Z"
     },
     {
       "titel": "Auf Windows testen",
