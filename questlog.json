@@ -1,14 +1,9 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2880,
-  "funkspruch": "Der Van zeigt beim ersten Flug seine Nase, und mit Alt schaut man sich um. Als Nächstes: weitere Vorschläge.",
+  "schrott": 2920,
+  "funkspruch": "Spielautomat steht im Wohnraum: drei Spiele gegen die Schiffs-KI. Als Nächstes kommt die Nachtliste dran.",
   "aufgaben": [
-    {
-      "titel": "Spinne als erster Roboter",
-      "status": "fertig",
-      "zeit": "2027-01-01T17:09:25Z"
-    },
     {
       "titel": "Neuen Trailer ansehen",
       "status": "du",
@@ -70,24 +65,9 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "Neue Arme für den Cracker",
-      "status": "fertig",
-      "zeit": "2027-01-01T18:53:34Z"
-    },
-    {
-      "titel": "Spinne bringt Kurier mit",
-      "status": "fertig",
-      "zeit": "2027-01-01T18:09:04Z"
-    },
-    {
       "titel": "Handbook mit Kategorien",
       "status": "fertig",
       "zeit": "2027-01-01T19:27:57Z"
-    },
-    {
-      "titel": "Neue Windows-Version",
-      "status": "fertig",
-      "zeit": "2027-01-01T20:01:45Z"
     },
     {
       "titel": "Feuer brennt beim Laden",
@@ -103,6 +83,26 @@
       "titel": "Van zeigt seine Nase",
       "status": "fertig",
       "zeit": "2027-01-01T20:24:59Z"
+    },
+    {
+      "titel": "Spielautomat ausprobieren",
+      "status": "du",
+      "zeit": "2027-01-01T20:56:32Z"
+    },
+    {
+      "titel": "Spielautomat gebaut",
+      "status": "fertig",
+      "zeit": "2027-01-01T20:56:32Z"
+    },
+    {
+      "titel": "Karten: fertige Felder",
+      "status": "fertig",
+      "zeit": "2027-01-01T20:56:32Z"
+    },
+    {
+      "titel": "Nachtliste abarbeiten",
+      "status": "offen",
+      "zeit": "2027-01-01T20:56:32Z"
     }
   ]
 }
