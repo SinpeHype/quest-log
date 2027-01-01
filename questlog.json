@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2820,
-  "funkspruch": "Jede Maschine erklärt jetzt, wofür man sie braucht. Das Fragezeichen gibt es in allen Fenstern, die Windows-Version ist neu.",
+  "schrott": 2860,
+  "funkspruch": "Die Rakete brennt beim Laden jetzt durch. Die Zettel der alten Crew geben Geld und Data. Als Nächstes: neue Vorschläge.",
   "aufgaben": [
     {
       "titel": "Parkregal der Kuriere",
@@ -13,11 +13,6 @@
       "titel": "Spinne als erster Roboter",
       "status": "fertig",
       "zeit": "2027-01-01T17:09:25Z"
-    },
-    {
-      "titel": "Eigenregie-Schicht",
-      "status": "fertig",
-      "zeit": "2027-01-01T16:21:20Z"
     },
     {
       "titel": "Neuen Trailer ansehen",
@@ -80,11 +75,6 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "TikTok Folge 1 ansehen",
-      "status": "fertig",
-      "zeit": "2027-01-01T12:17:27Z"
-    },
-    {
       "titel": "Neue Arme für den Cracker",
       "status": "fertig",
       "zeit": "2027-01-01T18:53:34Z"
@@ -103,6 +93,16 @@
       "titel": "Neue Windows-Version",
       "status": "fertig",
       "zeit": "2027-01-01T20:01:45Z"
+    },
+    {
+      "titel": "Feuer brennt beim Laden",
+      "status": "fertig",
+      "zeit": "2027-01-01T20:18:16Z"
+    },
+    {
+      "titel": "Zettel geben Belohnung",
+      "status": "fertig",
+      "zeit": "2027-01-01T20:18:16Z"
     }
   ]
 }
