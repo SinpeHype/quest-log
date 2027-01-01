@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2760,
-  "funkspruch": "Der Cracker hat neue, kräftige Arme mit Hydraulik und Krallen. Der erste Kurier kommt jetzt gratis mit der Kommandozentrale.",
+  "schrott": 2780,
+  "funkspruch": "Im Esc-Menü gibt es jetzt ein richtiges Handbuch: jeder Roboter, jedes Werkzeug und jede Maschine hat eine eigene Seite.",
   "aufgaben": [
     {
       "titel": "Parkregal der Kuriere",
@@ -90,11 +90,6 @@
       "zeit": "2027-01-01T12:17:27Z"
     },
     {
-      "titel": "Karte und Hologramm",
-      "status": "fertig",
-      "zeit": "2026-12-31T22:32:48Z"
-    },
-    {
       "titel": "Neue Arme für den Cracker",
       "status": "fertig",
       "zeit": "2027-01-01T18:53:34Z"
@@ -103,6 +98,11 @@
       "titel": "Spinne bringt Kurier mit",
       "status": "fertig",
       "zeit": "2027-01-01T18:09:04Z"
+    },
+    {
+      "titel": "Handbook mit Kategorien",
+      "status": "fertig",
+      "zeit": "2027-01-01T19:27:57Z"
     }
   ]
 }
