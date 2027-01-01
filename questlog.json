@@ -2,12 +2,12 @@
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
   "schrott": 2580,
-  "funkspruch": "Claude arbeitet die Nacht durch, in einer Kopie: Fehler suchen, Spielablauf verbessern. Morgen wählt Niklas aus, was ins Spiel kommt.",
+  "funkspruch": "Nacht geschafft: 40 Änderungen in der Kopie, Testlauf 6:17 Stunden ohne Fehler. Jetzt wählt Niklas aus, was ins Spiel kommt.",
   "aufgaben": [
     {
-      "titel": "Nachtarbeit: Fehler, Ablauf",
-      "status": "arbeit",
-      "zeit": "2027-01-01T02:55:36Z"
+      "titel": "Nachtarbeit: auswählen",
+      "status": "du",
+      "zeit": "2027-01-01T08:42:04Z"
     },
     {
       "titel": "Roboter-Zeichen auf Karte",
