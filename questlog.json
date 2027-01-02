@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2960,
-  "funkspruch": "Nachtschicht geschafft: alle 23 Wünsche als erste Version gebaut, dazu 16 eigene Punkte. Jetzt wählt Niklas aus, was ins Spiel kommt.",
+  "schrott": 2980,
+  "funkspruch": "TikTok Folge 2 ist geschnitten: die Fabrik in 19 Sekunden. Niklas schaut sie an und plant sie ein.",
   "aufgaben": [
     {
       "titel": "Neuen Trailer ansehen",
@@ -65,9 +65,9 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "TikTok Folge 2 drehen",
-      "status": "arbeit",
-      "zeit": "2027-01-02T08:56:40Z"
+      "titel": "TikTok Folge 2 ansehen",
+      "status": "du",
+      "zeit": "2027-01-02T09:10:02Z"
     },
     {
       "titel": "Zettel geben Belohnung",
