@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 3020,
-  "funkspruch": "Das Spiel schreibt jetzt Zeiten mit und hat eine Feedback-Taste. Fehlt noch: der Fragebogen selbst. Danach dürfen die ersten Freunde ran.",
+  "schrott": 3040,
+  "funkspruch": "Der Fragebogen steht und ist mit dem Spiel verbunden. Als Nächstes: eine neue Windows-Fassung, dann dürfen die ersten Freunde ran.",
   "aufgaben": [
     {
       "titel": "Neuen Trailer ansehen",
@@ -101,8 +101,8 @@
     },
     {
       "titel": "Fragebogen für Freunde",
-      "status": "du",
-      "zeit": "2027-01-02T10:39:35Z"
+      "status": "fertig",
+      "zeit": "2027-01-02T10:51:15Z"
     }
   ]
 }
