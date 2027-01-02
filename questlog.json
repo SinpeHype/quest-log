@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 3080,
-  "funkspruch": "Tester können jetzt jederzeit „Das nervt gerade“ drücken, mit Bild. Niklas probiert die Version auf Windows, dann dürfen Freunde ran.",
+  "schrott": 3100,
+  "funkspruch": "Die Testerversion läuft jetzt vier Wochen und sagt dann Danke. Als Nächstes probiert Niklas sie auf Windows, dann dürfen Freunde ran.",
   "aufgaben": [
     {
       "titel": "Neuen Trailer ansehen",
@@ -97,7 +97,7 @@
     {
       "titel": "Testerversion gebaut",
       "status": "fertig",
-      "zeit": "2027-01-02T11:19:13Z"
+      "zeit": "2027-01-02T17:21:22Z"
     },
     {
       "titel": "Testerversion ausprobieren",
