@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2940,
-  "funkspruch": "Nachtschicht läuft: 19 Wünsche von Niklas, vor allem Fabrik, Roboter und Preise. Morgen früh gibt es die Übersicht.",
+  "schrott": 2960,
+  "funkspruch": "Nachtschicht geschafft: alle 23 Wünsche als erste Version gebaut, dazu 16 eigene Punkte. Jetzt wählt Niklas aus, was ins Spiel kommt.",
   "aufgaben": [
     {
       "titel": "Neuen Trailer ansehen",
@@ -65,11 +65,6 @@
       "zeit": "2026-12-31T17:25:24Z"
     },
     {
-      "titel": "Handbook mit Kategorien",
-      "status": "fertig",
-      "zeit": "2027-01-01T19:27:57Z"
-    },
-    {
       "titel": "Feuer brennt beim Laden",
       "status": "fertig",
       "zeit": "2027-01-01T20:18:16Z"
@@ -101,8 +96,13 @@
     },
     {
       "titel": "Nachtliste abarbeiten",
-      "status": "arbeit",
-      "zeit": "2027-01-01T22:24:42Z"
+      "status": "fertig",
+      "zeit": "2027-01-02T08:30:01Z"
+    },
+    {
+      "titel": "Nacht-Auswahl treffen",
+      "status": "du",
+      "zeit": "2027-01-02T08:30:01Z"
     }
   ]
 }
