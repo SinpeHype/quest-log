@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 3040,
-  "funkspruch": "Der Fragebogen steht und ist mit dem Spiel verbunden. Als Nächstes: eine neue Windows-Fassung, dann dürfen die ersten Freunde ran.",
+  "schrott": 3060,
+  "funkspruch": "Testerversion ist gebaut: Das Spiel fragt nach jedem Abschnitt kurz nach. Niklas probiert sie auf Windows, dann dürfen Freunde ran.",
   "aufgaben": [
     {
       "titel": "Neuen Trailer ansehen",
@@ -75,19 +75,9 @@
       "zeit": "2027-01-01T22:24:42Z"
     },
     {
-      "titel": "Spielautomat gebaut",
-      "status": "fertig",
-      "zeit": "2027-01-01T20:56:32Z"
-    },
-    {
       "titel": "Karten: fertige Felder",
       "status": "fertig",
       "zeit": "2027-01-01T20:56:32Z"
-    },
-    {
-      "titel": "Nachtliste abarbeiten",
-      "status": "fertig",
-      "zeit": "2027-01-02T08:30:01Z"
     },
     {
       "titel": "Nacht ins Spiel übernehmen",
@@ -103,6 +93,16 @@
       "titel": "Fragebogen für Freunde",
       "status": "fertig",
       "zeit": "2027-01-02T10:51:15Z"
+    },
+    {
+      "titel": "Testerversion gebaut",
+      "status": "fertig",
+      "zeit": "2027-01-02T11:10:00Z"
+    },
+    {
+      "titel": "Testerversion ausprobieren",
+      "status": "du",
+      "zeit": "2027-01-02T11:10:00Z"
     }
   ]
 }
