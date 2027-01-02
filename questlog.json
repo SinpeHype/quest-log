@@ -2,7 +2,7 @@
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
   "schrott": 3020,
-  "funkspruch": "Presse und Schmelze haben jetzt eine zweite Buchse: Das Kabel nimmt die, die du siehst. Jetzt ist Niklas mit Spielen dran.",
+  "funkspruch": "Das Spiel schreibt jetzt Zeiten mit und hat eine Feedback-Taste. Fehlt noch: der Fragebogen selbst. Danach dürfen die ersten Freunde ran.",
   "aufgaben": [
     {
       "titel": "Neuen Trailer ansehen",
@@ -70,11 +70,6 @@
       "zeit": "2027-01-02T09:10:02Z"
     },
     {
-      "titel": "Van zeigt seine Nase",
-      "status": "fertig",
-      "zeit": "2027-01-01T20:24:59Z"
-    },
-    {
       "titel": "Spielautomat ausprobieren",
       "status": "fertig",
       "zeit": "2027-01-01T22:24:42Z"
@@ -103,6 +98,11 @@
       "titel": "Bordcomputer ausprobieren",
       "status": "du",
       "zeit": "2027-01-02T10:07:49Z"
+    },
+    {
+      "titel": "Fragebogen für Freunde",
+      "status": "du",
+      "zeit": "2027-01-02T10:39:35Z"
     }
   ]
 }
