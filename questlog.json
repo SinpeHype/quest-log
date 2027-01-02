@@ -1,8 +1,8 @@
 {
   "spiel": "OrbitCleanup",
   "ring": "Der Ring",
-  "schrott": 2980,
-  "funkspruch": "TikTok Folge 2 ist geschnitten: die Fabrik in 19 Sekunden. Niklas schaut sie an und plant sie ein.",
+  "schrott": 3000,
+  "funkspruch": "Die Nachtschicht ist im Spiel: Bordcomputer mit Kabel, Hologramm, neue Preise und vieles mehr. Jetzt ist Niklas mit Spielen dran.",
   "aufgaben": [
     {
       "titel": "Neuen Trailer ansehen",
@@ -70,11 +70,6 @@
       "zeit": "2027-01-02T09:10:02Z"
     },
     {
-      "titel": "Zettel geben Belohnung",
-      "status": "fertig",
-      "zeit": "2027-01-01T20:18:16Z"
-    },
-    {
       "titel": "Van zeigt seine Nase",
       "status": "fertig",
       "zeit": "2027-01-01T20:24:59Z"
@@ -101,8 +96,13 @@
     },
     {
       "titel": "Nacht ins Spiel übernehmen",
-      "status": "arbeit",
-      "zeit": "2027-01-02T09:17:27Z"
+      "status": "fertig",
+      "zeit": "2027-01-02T10:07:49Z"
+    },
+    {
+      "titel": "Bordcomputer ausprobieren",
+      "status": "du",
+      "zeit": "2027-01-02T10:07:49Z"
     }
   ]
 }
